@@ -1,13 +1,22 @@
-# Build / generated artifacts
-build/
-bin/
-lib/
-*.o
-*.a
-*.so
-*.elf
-*.hex
-*.bin
+# Build outputs (make build)
+output/
+
+# KiCad backups, locks and caches
+*-backups/
+*.kicad_prl
+*.lck
+\#auto_saved_files#
+_autosave-*
+fp-info-cache
+*.bak
+
+# FreeCAD backups
+*.FCBak
+*.FCStd1
+
+# Python
+__pycache__/
+*.pyc
 
 # IDE files
 .vscode/
@@ -22,11 +31,3 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.log
-
-# .claude validation lib must stay tracked despite the generic lib/ rule
-!.claude/lib/
-!.claude/lib/*
-
-# Per-task working artifacts.
-Plan.md
-Task.md

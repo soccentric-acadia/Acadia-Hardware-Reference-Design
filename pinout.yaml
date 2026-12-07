@@ -1,0 +1,65 @@
+# Acadia pinout — single source of truth for connector pin assignments.
+#
+# Schema
+#   product:   product name
+#   revision:  board revision this file describes (rev-A, rev-B, ...)
+#   soc:       SoC / MCU part number the soc_pin column refers to
+#   connectors:
+#     <REFDES>:                  schematic reference designator (J1, J2, ...)
+#       description: what the connector is for
+#       part:        connector manufacturer part number
+#       pins:        list of pins, one entry per physical pin
+#         - pin:        physical pin number on the connector (int or "A1")
+#           signal:     net name as used in the schematic
+#           voltage:    nominal level ("3.3V", "1.8V", "5V", "GND", "analog")
+#           soc_pin:    SoC ball / pin name, or null if not SoC-connected
+#           peripheral: SoC peripheral function (e.g. UART2_TX), or null
+#           notes:      anything a firmware or bring-up engineer must know
+#
+# Every value marked TBD is a PLACEHOLDER from the repository template.
+# Replace it with real data from the schematic before relying on it.
+
+product: Acadia
+revision: rev-A
+soc: TBD
+
+connectors:
+  J1:
+    description: TBD - power input (placeholder)
+    part: TBD
+    pins:
+      - pin: 1
+        signal: VIN
+        voltage: TBD
+        soc_pin: null
+        peripheral: null
+        notes: TBD - placeholder entry from template
+      - pin: 2
+        signal: GND
+        voltage: GND
+        soc_pin: null
+        peripheral: null
+        notes: TBD - placeholder entry from template
+
+  J2:
+    description: TBD - debug UART header (placeholder)
+    part: TBD
+    pins:
+      - pin: 1
+        signal: GND
+        voltage: GND
+        soc_pin: null
+        peripheral: null
+        notes: TBD - placeholder entry from template
+      - pin: 2
+        signal: DBG_UART_TX
+        voltage: TBD
+        soc_pin: TBD
+        peripheral: TBD
+        notes: TBD - SoC transmit, connect to adapter RX
+      - pin: 3
+        signal: DBG_UART_RX
+        voltage: TBD
+        soc_pin: TBD
+        peripheral: TBD
+        notes: TBD - SoC receive, connect to adapter TX

@@ -1,8 +1,12 @@
-# Basecamp pipeline. This repository has nothing to compile; `make build`
-# prints a no-op message so every repository runs the same pipeline.
-# Needs only make. No sudo is used anywhere.
+# Basecamp pipeline. `make setup` pulls the pinned KiCad image and builds the
+# pinned FreeCAD image; `make build` produces fab, BOM, schematic PDF, board
+# STEP and enclosure STEP/STL into output/.
+# Needs only make and Docker (user in the docker group). No sudo is used
+# anywhere; containers run as the host user.
 version: 1
 
 stages:
+  - name: setup
+    run: make setup
   - name: build
     run: make build

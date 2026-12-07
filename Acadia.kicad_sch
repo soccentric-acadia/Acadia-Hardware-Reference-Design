@@ -1,0 +1,22 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "a620d170-d66d-4191-bb07-0d32ff51adde")
+	(paper "A4")
+	(title_block
+		(title "Acadia Hardware Reference Design")
+		(date "")
+		(rev "A")
+		(company "SoCcentric")
+		(comment 1 "Acadia reference design - starter schematic (blank, TBD)")
+		(comment 2 "Pin assignments: see pinout.yaml")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
