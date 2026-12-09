@@ -1,0 +1,194 @@
+# Acadia rev-A — mechanical/electrical interface contract
+#
+# SINGLE SOURCE OF TRUTH shared by the EE agent (KiCad placement) and the ME
+# agent (FreeCAD enclosure). Neither side changes a value here on its own:
+# a change is written to docs/yaml-change-request.md, applied here, and both
+# builds are re-run (EE: placement + DRC; ME: model + fit check).
+#
+# Coordinate system (same as KiCad drill origin and the repo's STEP export):
+#   origin  = PCB lower-left corner (top view), board bottom face at Z = 0
+#   +X      = along the DIN rail (left -> right, seen from the front)
+#   +Y      = up (towards the TOP end plate)
+#   +Z      = out of the PCB top face (towards the FRONT wall / user)
+#   units   = mm, degrees
+#
+# "Nominal" heights/cut-outs come from public drawings (marked ⚠). The EE
+# agent confirms each against the chosen MPN's drawing; the ME agent builds
+# every opening from the cut-out rule in `opening_rule` below and the PCB STEP,
+# using these values only as a cross-check (difference > 0.3 mm = log + fix).
+#
+# rev-A review fixes applied (issues.md ISS-011, -015, -020, -021, -022, -024,
+# -026, -027, -028, -030, -031, -032, -034, -046, -047, -065, -066).
+
+schema_version: 2
+product: Acadia
+revision: rev-A
+
+board:
+  outline: rectangle
+  size_x: 180.0
+  size_y: 110.0
+  thickness: 1.6
+  thickness_tol: 0.10            # tightened from ±0.16 so the 2.05 mm slot keeps ≥ 0.175 mm per side (ME §6)
+  corner_radius: 1.0
+  layers: 6
+  side_rail_keepout:             # PCB slides into extrusion slots along both X edges (ISS-030, ISS-066)
+    edges: [x_min, x_max]
+    components: none             # no parts and no courtyards within 3.5 mm of X = 0 and X = 180 (either side)
+    component_keepout_width: 3.5
+    outer_copper_keepout_width: 1.7   # L1/L6 copper ≥ 1.7 mm from the X edges (slot engagement 1.5 + 0.2)
+    inner_copper_keepout_width: 2.0   # L2–L5 copper ≥ 2.0 mm from the X edges
+    y_edge_copper_keepout: 0.5        # Y edges keep the normal 0.5 mm (planes 1.0 mm) rule
+  bottom_side_max_component_height: 6.5   # 8.0 mm cavity to the back wall − 1.5 mm clearance (ISS-024)
+  top_side_max_component_height: 16.0     # tallest = stacked USB-A
+  edge_connector_overhang_max: 1.5        # connector faces may overhang board edge by ≤ 1.5 mm
+  routing: "1-up, no panel; X edges routed smooth with no tabs or mouse-bites (they slide in the slots)"
+
+mounting_holes:
+  # PCB is held by the extrusion side slots; H1/H2 screw it to the two internal
+  # ribs of the extrusion (tapped M3). Both holes are plated and on net FE
+  # (functional earth = chassis). Board GND connects to FE at each hole through
+  # 1 MOhm || 10 nF 2 kV (EE section 6.4). Both on the same Y (ISS-047).
+  - {ref: H1, x: 42.0,  y: 37.0, drill: 3.2, pad: 6.5, plated: true, net: FE, keepout_radius: 4.5, screw: "M3x8 ISO 7380 A2 + serrated washer", rib_height_from_back_wall: 8.0}
+  - {ref: H2, x: 119.0, y: 37.0, drill: 3.2, pad: 6.5, plated: true, net: FE, keepout_radius: 4.5, screw: "M3x8 ISO 7380 A2 + serrated washer", rib_height_from_back_wall: 8.0}
+
+standoffs:
+  # ISS-011: every module/card fixing point with coordinates. EE places these
+  # from the footprints and fails check_placement if a footprint-derived hole
+  # differs by > 0.10 mm (then raises docs/yaml-change-request.md).
+  cm5:                           # CM5 module 55 x 40, holes inset 3.5 mm (CM5 DS mechanical drawing), module lower-left at (60, 42)
+    - {ref: MH_CM5_1, x: 63.5,  y: 45.5, drill: 2.7, pad: 5.0, net: GND, standoff: "M2.5 standoff to suit the 1.5 mm DF40 stack ⚠"}
+    - {ref: MH_CM5_2, x: 111.5, y: 45.5, drill: 2.7, pad: 5.0, net: GND}
+    - {ref: MH_CM5_3, x: 63.5,  y: 78.5, drill: 2.7, pad: 5.0, net: GND}
+    - {ref: MH_CM5_4, x: 111.5, y: 78.5, drill: 2.7, pad: 5.0, net: GND}
+  m2_mkey:                       # NVMe, card centreline x = 162, card contact edge at y = 19.0 ⚠ (from socket drawing)
+    - {ref: MH_M2_2230, x: 162.0, y: 49.0, card: "2230", net: GND, standoff: "M2 SMD standoff, height per socket drawing ⚠"}
+    - {ref: MH_M2_2242, x: 162.0, y: 61.0, card: "2242", net: GND}
+    - {ref: MH_M2_2280, x: 162.0, y: 99.0, card: "2280", net: GND}
+  m2_bkey:                       # LTE 3042, card centreline x = 135, card contact edge at y = 44.0 ⚠
+    - {ref: MH_LTE_3042, x: 135.0, y: 86.0, card: "3042", net: GND, standoff: "M2 SMD standoff ⚠"}
+
+enclosure_reference:
+  pcb_bottom_z_in_enclosure: 8.0        # PCB bottom face sits on the rib tops, 8.00 ±0.05 above the inner back-wall surface
+  inner_front_wall_z_from_pcb_bottom: 29.6
+  orientation: "PCB parallel to the back (DIN) face; connectors exit through TOP and BOTTOM end plates"
+  construction: "aluminium U-channel extrusion (back + side walls with PCB slots, cover C-channels and two support ribs under the PCB) + screw-down front cover with CM5 thermal pedestal + two end plates"
+  pcb_slot_engagement: 1.5          # PCB X edges enter the side-wall slots by 1.5 mm
+  receptacle_face_behind_plate_outer: 2.3   # endplate_gap 0.3 + plate 2.0: every receptacle face sits this far behind the outer plate face
+  support_ribs:                     # extruded full length, then milled down to rib_relief_height except a pad around H1/H2 (ME §7.4)
+    - {x_center: 42.0,  width: 6.0, pad_y1: 27.0, pad_y2: 47.0}
+    - {x_center: 119.0, width: 6.0, pad_y1: 27.0, pad_y2: 47.0}
+  rib_relief_height: 3.0            # outside the pads the rib top is 3.0 mm above the back wall (5.0 mm below the PCB) so THT leads of bottom/top-edge connectors and relays clear it
+
+opening_rule:
+  # ISS-026/027: one rule for every end-plate opening.
+  # Receptacle faces sit 2.3 mm behind the outer plate face, so a mating plug
+  # enters the opening. cutout_w/cutout_h below are therefore the MATING-PLUG
+  # ENVELOPE (plug drawing or plug survey) where the plug is larger than the
+  # receptacle face (USB-C, HDMI), and the receptacle panel cut-out otherwise
+  # (RJ45, USB-A, terminal headers: plug body ≤ receptacle face).
+  # The ME adds clr_metal (0.30 mm) per side. Minimum web between finished
+  # openings (after clearance) = 1.5 mm; all webs below are ≥ 1.6 mm.
+  clearance_per_side: 0.30
+  min_web_after_clearance: 1.5
+
+edge_connectors:
+  # x = connector centre line along the edge; facing = direction the mating plug is inserted FROM
+  # z_center/cutout = nominal opening centre height above PCB TOP face and opening size before clearance (W along X, H along Z)
+  # Terminal headers are RIGHT-ANGLE parts (Phoenix MSTBA / MC = angled; MSTBVA / MCV are the vertical versions and are wrong here).
+  bottom:   # Y = 0 edge, facing -Y, exits through BOTTOM end plate
+    - {ref: J_PWR,   desc: "24 V DC power in, 3-pos 5.08 mm right-angle pluggable header (V+, V-, FE)", mpn: "Phoenix Contact MSTBA 2,5/3-G-5,08 (1757255, header, right-angle) + MSTB 2,5/3-ST-5,08 (plug) ⚠", x: 12.5, z_center: 5.0, cutout_w: 16.5, cutout_h: 11.0, mate: terminal_plug, label: "24V DC  + - FE  (no AC)"}
+    - {ref: J_SVC,   desc: "USB-C service port: debug console (CP2102N) + rpiboot (USB 2.0 device)", mpn: "GCT USB4105-GF-A ⚠", x: 30.0, z_center: 1.6, cutout_w: 12.4, cutout_h: 6.5, cutout_basis: "USB-C plug overmould envelope ⚠", mate: usb_c_plug, label: "SERVICE"}
+    - {ref: J_ETH,   desc: "Gigabit Ethernet RJ45 magjack with LEDs, PoE-capable centre taps", mpn: "Amphenol/Pulse TRJG0926HENL (from CM5 IO Board reference) ⚠", x: 47.5, z_center: 6.8, cutout_w: 16.2, cutout_h: 13.8, mate: rj45_plug, label: "ETH / PoE"}
+    - {ref: J_USB3,  desc: "Dual stacked USB-A 3.0 host (CM5 USB3-0 lower, USB3-1 upper)", mpn: "per CM5 IO Board reference stacked USB-A ⚠", x: 66.0, z_center: 8.0, cutout_w: 15.0, cutout_h: 16.2, mate: usb_a_plug_x2, label: "USB 3.0"}
+    - {ref: J_HDMI0, desc: "HDMI 2.0 type A (CM5 HDMI0)", mpn: "per CM5 IO Board reference HDMI connector ⚠", x: 86.5, z_center: 3.3, cutout_w: 20.5, cutout_h: 8.5, cutout_basis: "HDMI plug overmould survey ⚠", mate: hdmi_a_plug, label: "HDMI 0"}
+    - {ref: J_HDMI1, desc: "HDMI 2.0 type A (CM5 HDMI1)", mpn: "same as J_HDMI0", x: 110.0, z_center: 3.3, cutout_w: 20.5, cutout_h: 8.5, cutout_basis: "HDMI plug overmould survey ⚠", mate: hdmi_a_plug, label: "HDMI 1"}
+    - {ref: SW_PWR,  desc: "Power button (right-angle tactile, to EC), actuated through a plunger in the end plate", mpn: "C&K PTS645VL58-2 LFS (right-angle 6x6) ⚠", x: 124.5, z_center: 3.5, cutout_w: 4.0, cutout_h: 4.0, mate: plunger, label: "PWR"}
+    - {ref: SW_SVC,  desc: "Service button: rpiboot (hold at power-on), recessed pinhole", mpn: "C&K PTS645VL58-2 LFS ⚠", x: 129.5, z_center: 3.5, cutout_w: 1.6, cutout_h: 1.6, mate: pinhole_tool, label: "BOOT"}
+    - {ref: J_ANA,   desc: "Analog/1-Wire field terminals, 12-pos 3.5 mm right-angle pluggable: AI1 AI2 AGND AI3 AI4 AGND AO1 AO2 AGND 1W_DQ 1W_3V3 1W_GND", mpn: "Phoenix Contact MC 1,5/12-G-3,5 (right-angle) + FK-MC 0,5/12-ST-3,5 ⚠", x: 154.8, z_center: 4.5, cutout_w: 43.0, cutout_h: 9.0, mate: terminal_plug, label: "AI1 AI2 ⏚ AI3 AI4 ⏚ AO1 AO2 ⏚ 1W 3V3 ⏚"}
+  top:      # Y = 110 edge, facing +Y, exits through TOP end plate
+    - {ref: J_SER,   desc: "Isolated RS-485 / RS-232 port (one UART, mode selectable), 4-pos 3.5 mm right-angle: A/TXD, B/RXD, SHLD (to FE via RC), GND_ISO", mpn: "Phoenix Contact MC 1,5/4-G-3,5 + plug ⚠", x: 11.4, z_center: 4.5, cutout_w: 15.0, cutout_h: 9.0, mate: terminal_plug, label: "RS485/232 A/TX B/RX SH ⏚iso"}
+    - {ref: SW_TSER, desc: "Side-actuated 2-pos DIP, SER domain only: 1 = RS-485 120R termination (transceiver termination-enable pin), 2 = slew-limited mode", mpn: "side-actuated SMD DIP, 2.54 mm pitch, 2 pos (e.g. C&K TDA02H0SK1) ⚠", x: 25.0, z_center: 2.5, cutout_w: 7.0, cutout_h: 4.0, mate: none, label: "TERM SLOW"}
+    - {ref: J_CAN,   desc: "Isolated CAN, 4-pos 3.5 mm right-angle: CAN_H, CAN_L, SHLD (to FE via RC), GND_ISO", mpn: "Phoenix Contact MC 1,5/4-G-3,5 + plug ⚠", x: 39.6, z_center: 4.5, cutout_w: 15.0, cutout_h: 9.0, mate: terminal_plug, label: "CAN H L SH ⏚iso"}
+    - {ref: SW_TCAN, desc: "Side-actuated 2-pos DIP, CAN domain only: 1 = CAN 120R split termination, 2 = not connected", mpn: "same family as SW_TSER ⚠", x: 53.2, z_center: 2.5, cutout_w: 7.0, cutout_h: 4.0, mate: none, label: "CAN TERM"}
+    - {ref: J_DI,    desc: "8 isolated 24 V digital inputs (IEC 61131-2 Type 1/3), 10-pos 3.5 mm right-angle: DI1 DI2 DI3 DI4 COMA DI5 DI6 DI7 DI8 COMB", mpn: "Phoenix Contact MC 1,5/10-G-3,5 + plug ⚠", x: 78.3, z_center: 4.5, cutout_w: 36.0, cutout_h: 9.0, mate: terminal_plug, label: "DI1 DI2 DI3 DI4 COMA DI5 DI6 DI7 DI8 COMB"}
+    - {ref: J_RLY,   desc: "4 relay outputs, SELV only (≤ 30 V DC / 24 V AC, 3 A), 8-pos 3.81 mm right-angle: R1NO R1C R2NO R2C R3NO R3C R4NO R4C", mpn: "Phoenix Contact MC 1,5/8-G-3,81 + FK-MC 1,5/8-ST-3,81 ⚠", x: 114.65, z_center: 4.5, cutout_w: 31.5, cutout_h: 9.0, mate: terminal_plug, label: "R1 NO C  R2 NO C  R3 NO C  R4 NO C"}
+
+end_plate_items:
+  # Items mounted on the end plates, connected to the PCB by cable (not PCB-mounted).
+  # ISS-028: two staggered rows; SMA nut A/F 8 mm ⚠, tightened with a nut driver
+  # whose envelope is Ø13 mm. Same-row pitch 14 mm, row-to-row diagonal ≥ 14 mm,
+  # every hole ≥ 4 mm from a plate edge, nothing else inside the Ø13 envelope.
+  top:
+    - {ref: ANT1, desc: "Wi-Fi/BT (CM5 U.FL -> RP-SMA bulkhead, 150 mm pigtail)", type: "RP-SMA female bulkhead, D-cut 6.4 x 5.8 ⚠", x: 155.0, z_center: 11.0, hole: "D-cut per bulkhead drawing", label: "WiFi"}
+    - {ref: ANT2, desc: "LTE main (M.2 B-key module MAIN U.FL -> SMA bulkhead)", type: "SMA female bulkhead ⚠", x: 162.0, z_center: 23.5, hole: "D-cut per bulkhead drawing", label: "LTE"}
+    - {ref: ANT3, desc: "LTE diversity (module DIV U.FL -> SMA bulkhead)", type: "SMA female bulkhead ⚠", x: 169.0, z_center: 11.0, hole: "D-cut per bulkhead drawing", label: "LTE DIV"}
+    - {ref: ANT4, desc: "802.15.4 Zigbee/Thread (radio module U.FL -> RP-SMA bulkhead, 200 mm pigtail)", type: "RP-SMA female bulkhead ⚠", x: 176.0, z_center: 23.5, hole: "D-cut per bulkhead drawing", label: "ZB/THR"}
+  tool_envelope_d: 13.0
+  top_pcb_access:
+    - {ref: J_SIM, desc: "Nano-SIM push-push holder on PCB top at the top edge, accessed through a slot in the TOP end plate with a screw-down cover", x: 140.0, card_insert_direction: "-Y", slot_w: 14.0, slot_h: 2.2, z_center: 1.5, card_travel: 2.5, latched_card_proud_of_plate: 0.5, note: "card_travel = push-push stroke from the holder drawing ⚠; the holder sits so a latched card stands 0.5 mm proud of the plate outer face (ISS-046)"}
+
+internal_parts:
+  - {ref: U_CM5, desc: "Raspberry Pi CM5 on 2x Hirose DF40C-100DS-0.4V(51) (1.5 mm mated)", footprint: "Raspberry-Pi-5-Compute-Module (CM5 IO Board reference lib)", center_x: 87.5, center_y: 62.0, rotation: 0, side: top, size_x: 55.0, size_y: 40.0, height_above_pcb_max: 6.5, mounting: "4x M2.5 at standoffs.cm5"}
+  - {ref: J_M2,  desc: "M.2 M-key socket, 4.2 mm height; card runs +Y", footprint: "M.2 M Key socket (CM5 IO Board reference: MTCONN MTSSD03-67MSW337)", socket_center_x: 162.0, socket_center_y: 17.0, rotation: 90, card_axis: "+Y", standoffs: "standoffs.m2_mkey", card_height_above_pcb_max: 6.0}
+  - {ref: J_LTE, desc: "M.2 B-key 3042 socket for LTE module (USB 2.0 + SIM)", socket_center_x: 135.0, socket_center_y: 42.0, rotation: 90, card_axis: "+Y", card_length: 42.0, card_width: 30.0, standoffs: "standoffs.m2_bkey"}
+  - {ref: U_ZB,  desc: "802.15.4 radio module (nRF52840, U.FL), outside the analog zone with a GND via fence", x: 124.0, y: 31.0, side: top}
+  - {ref: J_CAM, desc: "22-pin 0.5 mm MIPI CSI FPC (CM5 MIPI1)", mpn: "Hirose FH12-22S-0.5SH", x: 66.0, y: 35.0, rotation: 0, side: top, note: "internal; cable exits through a slot in the BOTTOM end plate only if a remote camera is used"}
+  - {ref: J_DSI, desc: "22-pin 0.5 mm MIPI DSI FPC (CM5 MIPI0)", mpn: "Hirose FH12-22S-0.5SH", x: 106.0, y: 35.0, rotation: 0, side: top}
+  - {ref: J_FAN, desc: "4-pin PWM fan header (DNP fan), JST SH, switched 5 V", mpn: "JST BM04B-SRSS-TB", x: 117.5, y: 64.0, side: top}
+  - {ref: J_SWD, desc: "RP2040 SWD, Tag-Connect TC2050-IDC-NL footprint (ISS-032)", x: 28.0, y: 62.0, side: top}
+  - {ref: J_CON, desc: "CM5 debug-UART console, 3-pin JST-SH BM03B-SRSS-TB, Raspberry Pi debug-connector pinout (ISS-032)", x: 36.0, y: 62.0, side: top}
+  - {ref: SW_CFG, desc: "Internal 2-pos DIP: 1 = force USB service mode, 2 = CM5 EEPROM_nWP (ON = boot EEPROM write-protected)", x: 20.0, y: 72.0, side: top}
+  - {ref: J_QWIIC, desc: "Qwiic/STEMMA QT 4-pin JST-SH on CM5 I2C1 (internal)", x: 48.0, y: 70.0, side: top}
+  - {ref: J_WDDIS, desc: "2-pin jumper: fitted = external watchdog disabled (production test / debug)", x: 14.0, y: 62.0, side: top}
+  - {ref: BT1,   desc: "CR2032 holder Keystone 3034 for the CM5 on-module RTC (VBAT), primary cell, not charged", x: 24.0, y: 48.0, side: bottom, height: 5.5}
+  - {ref: J_EXP, desc: "Internal expansion 2x8 2.54 mm: I2C1, SPI0 (+CE1 via DNP 0R in STD only), 3V3_CM5, 5V, GND", x: 50.0, y: 80.0, side: top}
+
+leds:
+  # SMD LEDs on PCB top under vertical light pipes that end flush with the FRONT face.
+  # 19 LEDs: green 11 (PWR, ACT, LTE, DI1–8), yellow 7 (STAT, R1–4, SER, CAN), RGB 1 (SYS). (ISS-021)
+  - {ref: LED_PWR,  x: 100.0, y: 22.0, color: green,  meaning: "+5V_SYS present"}
+  - {ref: LED_ACT,  x: 104.0, y: 22.0, color: green,  meaning: "CM5 LED_nACT (eMMC/NVMe activity)"}
+  - {ref: LED_STAT, x: 108.0, y: 22.0, color: yellow, meaning: "CM5 GPIO5 LED_STATUS (software)"}
+  - {ref: LED_SYS,  x: 112.0, y: 22.0, color: rgb,    meaning: "EC state; common-anode RGB PLCC4 (Würth 150141M173100 ⚠) driven by TCA9534 #2 P0–P2 (ISS-022)"}
+  - {ref: LED_LTE,  x: 116.0, y: 22.0, color: green,  meaning: "LTE module status (M.2 LED#1)"}
+  # Channel LEDs on y = 84.0: logic side, ≥ 3 mm from the relay-contact zone (y ≥ 87) (ISS-034).
+  # DI LEDs sit under their terminal pin (3.5 mm pitch); relay LEDs sit between each NO/C pin pair (7.62 mm pitch).
+  - {ref: LED_DI1, x: 62.55, y: 84.0, color: green, meaning: DI1}
+  - {ref: LED_DI2, x: 66.05, y: 84.0, color: green, meaning: DI2}
+  - {ref: LED_DI3, x: 69.55, y: 84.0, color: green, meaning: DI3}
+  - {ref: LED_DI4, x: 73.05, y: 84.0, color: green, meaning: DI4}
+  - {ref: LED_DI5, x: 80.05, y: 84.0, color: green, meaning: DI5}
+  - {ref: LED_DI6, x: 83.55, y: 84.0, color: green, meaning: DI6}
+  - {ref: LED_DI7, x: 87.05, y: 84.0, color: green, meaning: DI7}
+  - {ref: LED_DI8, x: 90.55, y: 84.0, color: green, meaning: DI8}
+  - {ref: LED_R1,  x: 103.22, y: 84.0, color: yellow, meaning: "Relay 1 energised"}
+  - {ref: LED_R2,  x: 110.84, y: 84.0, color: yellow, meaning: "Relay 2 energised"}
+  - {ref: LED_R3,  x: 118.46, y: 84.0, color: yellow, meaning: "Relay 3 energised"}
+  - {ref: LED_R4,  x: 126.08, y: 84.0, color: yellow, meaning: "Relay 4 energised"}
+  - {ref: LED_SER, x: 11.4, y: 84.0, color: yellow, meaning: "Serial activity (TX or RX)"}
+  - {ref: LED_CAN, x: 39.6, y: 84.0, color: yellow, meaning: "CAN activity"}
+light_pipe:
+  type: "vertical press-fit light pipe, flat top, length to suit (Bivar VLP series or equivalent) ⚠"
+  diameter_status_leds: 3.0     # LED_PWR .. LED_LTE (4.0 mm pitch)
+  diameter_channel_leds: 2.0    # LED_DI* (3.5 mm pitch), LED_R* (7.62 mm pitch), LED_SER, LED_CAN (ISS-065)
+  led_package: "0603 top-view (PLCC4 for LED_SYS), centred under the pipe"
+  pipe_bottom_gap_to_led: 0.5
+
+heat_sources:
+  - {ref: U_CM5,   x: 87.5, y: 62.0, power_w_typ: 6.0, power_w_max: 12.0, note: "BCM2712 location inside the module from the CM5 mechanical drawing ⚠; thermal block contacts the module's SoC/shield area"}
+  - {ref: U_5V,    x: 14.0, y: 26.0, power_w_typ: 0.6, power_w_max: 1.8, note: "5 V / 10 A buck (+5V_SYS) + inductor"}
+  - {ref: U_5VUSB, x: 30.0, y: 26.0, power_w_typ: 0.1, power_w_max: 1.0, note: "5 V / 6 A buck (+5V_USB) + inductor"}
+  - {ref: J_M2,    x: 162.0, y: 59.0, power_w_typ: 2.0, power_w_max: 8.3, note: "NVMe card centre (2280); thermal pad to front cover optional"}
+  - {ref: U_LTE,   x: 135.0, y: 65.0, power_w_typ: 0.5, power_w_max: 2.5, note: "M.2 B-key LTE module (3042), average"}
+  - {ref: K1_K4,   x: 114.0, y: 93.0, power_w_typ: 0.8, power_w_max: 0.8, note: "4 relay coils"}
+
+keepouts:
+  - {name: "CM5 thermal block footprint (no parts taller than CM5 within)", shape: rect, x1: 60.0, y1: 42.0, x2: 115.0, y2: 82.0, z_max_above_pcb: 6.5}
+  - {name: "Isolated domain SER (GND_ISO_SER)", shape: rect, x1: 3.5, y1: 92.0, x2: 30.3, y2: 110.0, note: "creepage ≥ 3.0 / clearance ≥ 2.0 to anything else, all layers"}
+  - {name: "Isolated domain CAN (GND_ISO_CAN)", shape: rect, x1: 30.3, y1: 92.0, x2: 58.5, y2: 110.0}
+  - {name: "Field-side DI zone (COMA/COMB)", shape: rect, x1: 58.5, y1: 92.0, x2: 97.6, y2: 110.0}
+  - {name: "Relay contact zone (SELV)", shape: rect, x1: 97.6, y1: 87.0, x2: 132.0, y2: 110.0, min_distance_to_logic: 3.0, note: "check_placement verifies ≥ 3.0 mm from every logic copper/part, incl. the LED row at y = 84"}
+  - {name: "ISOW7741 secondary-side copper keep-out", shape: per_footprint, note: "4 mm around the isolator's VISO/GND2 pins per ISOW774x DS layout section ⚠"}
+  - {name: "Bottom-side keep-out over support rib 1", side: bottom, shape: rect, x1: 38.5, y1: 27.0, x2: 45.5, y2: 47.0, except: [H1], note: "rib pad contacts PCB bottom (y 27–47 only; elsewhere the rib is relieved to 5.0 mm below the PCB, inside the 6.5 mm bottom height limit only for parts ≤ 4.5 mm over the rib strip); no bottom-side parts, no exposed copper, no THT lead protrusion > 0.5 mm; the plated H1 pad bears on the bare (masked) rib — that is the FE bond (ISS-031)"}
+  - {name: "Bottom-side keep-out over support rib 2", side: bottom, shape: rect, x1: 115.5, y1: 27.0, x2: 122.5, y2: 47.0, except: [H2]}

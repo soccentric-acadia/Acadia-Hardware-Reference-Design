@@ -1,0 +1,13 @@
+(version 1)
+# Acadia rev-A custom design rules (EE §10/§11.3)
+# X side rails: outer copper 1.7 mm, inner planes 2.0 mm, courtyards 3.5 mm.
+(rule "side_rail_outer_copper"
+  (constraint edge_clearance (min 1.7mm))
+  (condition "A.Layer == 'F.Cu' || A.Layer == 'B.Cu'"))
+(rule "side_rail_inner_copper"
+  (constraint edge_clearance (min 2.0mm))
+  (condition "A.Layer == 'In1.Cu' || A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu'"))
+# Isolation domain: the isolated nets keep 2.0 mm clearance on every layer.
+(rule "iso_clearance"
+  (constraint clearance (min 2.0mm))
+  (condition "A.NetClass == 'ISO' || B.NetClass == 'ISO'"))

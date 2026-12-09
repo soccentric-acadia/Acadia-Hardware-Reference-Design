@@ -1,0 +1,160 @@
+group,alias,value,unit,tolerance,expression,source,description
+board,board_L,180.0,mm,,,ME §4 / YAML board.size_x,PCB X size
+board,board_W,110.0,mm,,,ME §4 / YAML board.size_y,PCB Y size
+board,board_t,1.6,mm,+-0.10,,ME §4 / YAML board.thickness,PCB thickness
+board,thickness_tol,0.10,mm,,,YAML board.thickness_tol,PCB thickness tolerance (half-width)
+profile,wall_back,3.0,mm,,,ME §4,Extrusion back-wall thickness
+profile,wall_side,5.0,mm,,,ME §4,Side-wall thickness (outer face to inner face)
+profile,side_gap,1.5,mm,,,ME §4 / YAML pcb_slot_engagement,Slot engagement: PCB enters each side wall by this much
+profile,slot_depth,2.5,mm,,,ME §4,Slot depth into each side wall from the inner face
+profile,slot_w,2.05,mm,+0.10/0,,ME §4 (ISS-043),Slot width in Z finished after anodise
+profile,pcb_z,8.0,mm,+-0.05,,ME §4 / YAML pcb_bottom_z_in_enclosure,PCB bottom above the inner back-wall face = rib-pad top
+profile,pcb_to_cover,29.6,mm,,,ME §4 / YAML inner_front_wall_z_from_pcb_bottom,PCB bottom face to inner front-cover face
+profile,cover_t,3.0,mm,,,ME §4,Front cover thickness
+profile,fillet_out,2.0,mm,,,ME §4,Outer edge radius of the profile (rear edges; front edge 0.8 - see deviations)
+profile,fillet_out_front,0.8,mm,,,derived from wall_side and screwport_d (land 1.2),Front outer edge radius (limited by the cover C-channel land)
+mach,edge_break,0.4,mm,,,ME §4 / ME §D,Edge break on machined edges
+plate,endplate_t,2.0,mm,,,ME §4,End-plate thickness
+plate,endplate_gap,0.3,mm,,,ME §4 (ISS-045),Gap between the furthest connector face and the end-plate inner face
+rib,rib_w,6.0,mm,,,ME §4,Width of the two internal support ribs (X)
+rib,rib_x1,42.0,mm,,,ME §4 / YAML mounting_holes H1,Rib 1 centre X
+rib,rib_x2,119.0,mm,,,ME §4 / YAML mounting_holes H2,Rib 2 centre X
+rib,rib_h,8.00,mm,+-0.05,,ME §4 (ISS-044),Rib-pad height above the inner back-wall face
+rib,rib_pad_y,27.0-47.0,mm,,,ME §4 / YAML support_ribs.pad_y,Y span of each rib pad
+rib,rib_pad_y1,27.0,mm,,,ME §4 / YAML support_ribs.pad_y1,Start of each rib pad (Y)
+rib,rib_pad_y2,47.0,mm,,,ME §4 / YAML support_ribs.pad_y2,End of each rib pad (Y)
+rib,rib_relief_h,3.0,mm,,,ME §4 / YAML rib_relief_height,Rib height outside the pads
+rib,rib_screw_y,37.0,mm,,,YAML mounting_holes H1/H2 y,Rib screw Y (= H1/H2)
+rib,rib_screw_hole_d,2.5,mm,,,ISO tap drill M3,Tap drill for the M3 rib holes
+rib,rib_screw_depth,9.0,mm,,,ME §5.2,Tapped depth of the rib holes (rib pad + back wall)
+screw,screwport_d,2.6,mm,,,ME §4,Cover C-channel width (M3 thread-forming)
+screw,cover_screw_pitch,37.0,mm,approx,,ME §4,"Nominal cover screw pitch (actual pitch derived: see cover_screw_pitch_actual)"
+screw,cover_screw_count,4,,,,ME §4 (ISS-025),Cover screws per side wall
+screw,cover_screw_end_margin,10.0,mm,,,ME §7.5,Minimum distance of the first/last cover screw from the extrusion end
+screw,cover_channel_depth,6.0,mm,,,ME §5.2 (5 mm engagement >= 1.5*D),Depth of the continuous C-channel below the side-wall top face
+screw,cover_screw_d,3.4,mm,,,ISO 273 medium (M3),Clearance hole for M3 cover screws
+screw,cover_csk_d,6.0,mm,,,ISO 14581 M3,Countersink diameter for the M3 flat head
+screw,cover_csk_angle,90.0,deg,,,ISO 14581,Countersink angle
+screw,M3_d,3.0,mm,,,ISO 14581,Metric M3 nominal diameter
+screw,M4_d,4.0,mm,,,ISO 7380,Metric M4 nominal diameter
+screw,M2_d,2.0,mm,,,ISO 7045,Metric M2 nominal diameter
+screw,tap_drill_M3,2.5,mm,,,ISO tap drill M3,Tap drill diameter M3
+screw,tap_drill_M4,3.3,mm,,,ISO tap drill M4,Tap drill diameter M4
+screw,endplate_screw_depth,6.5,mm,,,ME §5.2 (6 mm engagement),Depth of the end-plate corner screw ports in the extrusion ends
+screw,endplate_screw_z1,6.0,mm,,,ME §7.4 (lower corner port),Corner screw-port Z (lower)
+screw,endplate_screw_z2,32.0,mm,,,ME §7.4 (upper corner port),Corner screw-port Z (upper; below the cover C-channel floor)
+screw,endplate_screw_d,3.4,mm,,,ISO 273 medium (M3),Clearance hole for M3 end-plate screws
+din,din_clip_screw,M4,,,,ME §4 (ISS-042),DIN clip fixing screw thread
+din,din_boss_t,6.5,mm,,,ME §4 (ISS-042),Back-wall thickness in the DIN boss band
+din,din_band_w,16.0,mm,,,ME §4,"Width of the DIN boss band (X, centred)"
+din,din_hole_depth,6.2,mm,,,derived: din_boss_t - 0.3,DIN clip M4 tapped hole depth (engagement 6.0 >= 1.5*D)
+din,din_hole_pitch,25.0,mm,,,clip drawing (assumed),DIN clip screw pitch along Y
+wall,keyhole_d1,8.0,mm,,,ME §4,Keyhole head opening diameter
+wall,keyhole_d2,4.5,mm,,,ME §4,Keyhole slot width
+wall,keyhole_x1,30.0,mm,,,ME §7.4,Keyhole 1 X
+wall,keyhole_x2,150.0,mm,,,ME §7.4,Keyhole 2 X
+wall,keyhole_slot_len,15.0,mm,,,ME §7.4,Keyhole slot length from the head centre
+clear,clr_metal,0.30,mm,,,ME §D / YAML opening_rule.clearance_per_side,Opening clearance per side (machined metal)
+clear,min_web,1.5,mm,,,ME §6 / YAML opening_rule.min_web_after_clearance,Minimum web between finished openings
+clear,receptacle_face_behind_plate,2.3,mm,,,YAML receptacle_face_behind_plate_outer,Receptacle face behind the outer plate face (IP20 basis)
+clear,receptacle_body_depth,10.0,mm,,,assumption (connector body depth),Modelled receptacle body depth used by checks 6 and 9
+clear,ip20_sphere_d,12.5,mm,,,IEC 60529 IP2X,IP20 test sphere diameter
+led,lp_d_status,3.0,mm,,,ME §4,Light pipe diameter status LEDs
+led,lp_d_chan,2.0,mm,,,ME §4,Light pipe diameter channel LEDs
+led,lp_hole_clearance,0.10,mm,,,ME §D,Light-pipe hole clearance on diameter
+led,led_h_above_pcb,0.8,mm,,,0603/PLCC4 package,LED package height above the PCB
+led,lp_bottom_gap,0.5,mm,,,YAML light_pipe.pipe_bottom_gap_to_led,Gap between light pipe and LED top
+thermal,pedestal_xy,22.0,mm,,,ME §4,Thermal pedestal footprint (square)
+thermal,pad_t,1.0,mm,,,ME §4,Thermal pad nominal thickness
+thermal,pad_comp,0.30,,,,ME §4,Target pad compression
+thermal,cm5_h_above_pcb,6.5,mm,,,YAML internal_parts.U_CM5.height_above_pcb_max,CM5 module max height above the PCB top (SoC/shield top)
+cover,label_recess_depth,0.2,mm,,,ME §7.5,Label recess depth
+cover,label_recess_margin,1.0,mm,,,ME §7.5,Label recess margin around the LED area
+sim,sim_slot_w,14.0,mm,,,YAML end_plate_items.top_pcb_access J_SIM,Nano-SIM slot width (X)
+sim,sim_slot_h,2.2,mm,,,YAML end_plate_items.top_pcb_access J_SIM,Nano-SIM slot height (Z)
+sim,sim_card_w,12.0,mm,,,ISO/IEC 7810 ID-000 (nano-SIM),Nano-SIM card width
+sim,sim_card_h,8.8,mm,,,ISO/IEC 7810 ID-000 (nano-SIM),Nano-SIM card inserted length
+sim,sim_card_t,0.67,mm,,,ISO/IEC 7810 ID-000 (nano-SIM),Nano-SIM card thickness
+sim,sim_card_travel,2.5,mm,,,YAML J_SIM card_travel,Push-push card travel from the latched position
+sim,sim_card_proud,0.5,mm,,,YAML J_SIM latched_card_proud_of_plate,Latched card protrusion beyond the plate outer face
+sim,simcover_l,18.0,mm,,,ME §5.1 (sized to the 14 mm slot + 2 mm land),SimCover length (X)
+sim,simcover_w,8.0,mm,,,ME §5.1,SimCover width (Z)
+sim,simcover_t,1.0,mm,,,ME §5.1,SimCover thickness
+sim,sim_pocket_l,13.0,mm,,,derived: sim_card_w + 1.0,SimCover card pocket length
+sim,sim_pocket_w,4.0,mm,,,derived: sim_slot_h + 1.8,SimCover card pocket width
+sim,sim_pocket_depth,0.7,mm,,,derived: sim_card_proud + 0.2,SimCover card pocket depth
+sim,sim_screw_d,2.2,mm,,,ISO 273 close (M2),SimCover clearance hole
+sim,sim_tap_d,1.6,mm,,,ISO tap drill M2,End-plate thread hole for the M2 SIM cover screws
+sim,sim_nut_cb_d,4.2,mm,,,PEM S-M2-0 (clinch nut),Clinch-nut counterbore in the end plate
+sim,sim_nut_cb_depth,1.2,mm,,,PEM S-M2-0 (clinch nut),Clinch-nut counterbore depth
+sim,sim_nut_thread_h,2.4,mm,,,PEM S-M2-0 (clinch nut),Clinch-nut thread height (engagement with the 2.0 plate)
+sim,sim_screw_x_offset,6.5,mm,,,derived: simcover_l/2 - 2.5,SimCover screw X offset from the slot centre
+plunger,plunger_stem_d,4.0,mm,,,ME §7.7,Plunger stem diameter
+plunger,plunger_bore_d,4.6,mm,,,derived: plunger_stem_d + 2*0.30,SW_PWR bore in the end plate (0.30 radial gap)
+plunger,plunger_collar_d,7.0,mm,,,ME §7.7 (captive shoulder),Plunger collar diameter
+plunger,plunger_collar_t,1.0,mm,,,ME §7.7 (captive shoulder),Plunger collar thickness
+plunger,switch_act_y,1.0,mm,,,SW_PWR right-angle switch (actuator face),Switch actuator face Y in PCB coordinates
+plunger,plunger_gap,0.3,mm,,,ME §D (button actuator gap),Gap between plunger nose and switch actuator
+ant,ant_d_cut_w,6.4,mm,,,YAML end_plate_items.top ANT types,SMA bulkhead D-cut width (X)
+ant,ant_d_cut_h,5.8,mm,,,YAML end_plate_items.top ANT types,"SMA bulkhead D-cut height (Z, across the flats)"
+ant,ant_nut_d,10.0,mm,,,SMA nut A/F 8 (drawing),Bulkhead nut outside diameter
+ant,ant_nut_h,2.5,mm,,,SMA bulkhead drawing,Bulkhead nut height
+ant,tool_envelope_d,13.0,mm,,,YAML tool_envelope_d,Nut-driver envelope diameter
+ant,ant_edge_margin,4.0,mm,,,ME §3 / ISS-028,Minimum distance from a D-hole to any plate edge
+ph,din_clip_w,35.0,mm,,,TS35 clip envelope (assumed),DIN clip placeholder width (X)
+ph,din_clip_l,40.0,mm,,,TS35 clip envelope (assumed),DIN clip placeholder length (Y)
+ph,din_clip_h,11.0,mm,,,TS35 clip envelope (assumed),DIN clip placeholder height off the back face
+ph,sma_body_d,5.0,mm,,,SMA bulkhead drawing,Bulkhead body diameter (inside the box)
+ph,sma_body_l,12.0,mm,,,SMA bulkhead drawing,Bulkhead body length (inside the box)
+ph,plug_len,25.0,mm,,,plug envelope survey,Mating-plug model length outside the plate
+ph,tool_clear_d,6.0,mm,,,screwdriver envelope,Screwdriver/socket envelope used by check 7
+chk,min_web_used,1.5,mm,,min_web,"ME §6, YAML opening_rule.min_web_after_clearance","Minimum web enforced by check 10"
+chk,engagement_factor,1.5,,,,ME §D,Minimum thread engagement as a multiple of nominal screw diameter
+geom,inner_front_z,,mm,,wall_back + pcb_z + pcb_to_cover,ME §4 (derived),Inner face of the front cover from the back-wall outer face
+geom,outer_D,,mm,,inner_front_z + cover_t,ME §4 (derived),Overall depth
+geom,inner_x_min,,mm,,side_gap,ME §4 (derived),Inner face of the left side wall (X)
+geom,inner_x_max,,mm,,board_L - side_gap,ME §4 (derived),Inner face of the right side wall (X)
+geom,outer_x_min,,mm,,inner_x_min - wall_side,ME §4 (derived),Left outer face
+geom,outer_x_max,,mm,,inner_x_max + wall_side,ME §4 (derived),Right outer face
+geom,outer_W,,mm,,board_L - 2*side_gap + 2*wall_side,ME §4 (derived),Overall width
+geom,bottom_overhang,1.5,mm,,,YAML board.edge_connector_overhang_max,Max connector overhang at the bottom PCB edge
+geom,top_overhang,1.5,mm,,,YAML board.edge_connector_overhang_max,Max connector overhang at the top PCB edge
+geom,ext_len,,mm,,bottom_overhang + endplate_gap + board_W + top_overhang + endplate_gap,ME §4 (derived from the STEP bbox when present),Extrusion cut length
+geom,outer_H,,mm,,ext_len + 2*endplate_t,ME §4 (derived),Overall height including end plates
+geom,ext_y0,,mm,,-(bottom_overhang + endplate_gap),ME §7.3 (derived),Extrusion start Y (= bottom end-plate inner face)
+geom,ext_y1,,mm,,ext_y0 + ext_len,ME §7.3 (derived),Extrusion end Y (= top end-plate inner face)
+geom,pcb_origin_z,,mm,,wall_back + pcb_z,ME §4 (derived),PCB bottom Z in enclosure coordinates
+geom,pcb_top_z,,mm,,pcb_origin_z + board_t,derived,PCB top Z in enclosure coordinates
+geom,slot_z_centre,,mm,,wall_back + pcb_z + board_t/2,ME §7.2 (derived),PCB slot centre Z
+geom,slot_z_min,,mm,,slot_z_centre - slot_w/2,ME §7.2 (derived),PCB slot lower face Z
+geom,slot_z_max,,mm,,slot_z_centre + slot_w/2,ME §7.2 (derived),PCB slot upper face Z
+geom,slot_x_left,,mm,,inner_x_min - slot_depth,ME §4 (derived),Left slot bottom X
+geom,slot_x_right,,mm,,inner_x_max + slot_depth,ME §4 (derived),Right slot bottom X
+geom,pcb_slot_z_clearance,,mm,,(slot_w - (board_t + thickness_tol))/2,ME §6 (derived),Z clearance per side at maximum board thickness
+geom,rib_top_z,,mm,,wall_back + rib_h,derived,Rib pad top Z (= pcb_origin_z as a datum)
+geom,rib_relief_top_z,,mm,,wall_back + rib_relief_h,derived,Relieved rib top Z outside the pads
+geom,din_band_x0,,mm,,board_L/2 - din_band_w/2,derived,DIN boss band start X
+geom,din_band_x1,,mm,,board_L/2 + din_band_w/2,derived,DIN boss band end X
+geom,din_hole_y1,,mm,,(ext_y0 + ext_y1)/2 - din_hole_pitch/2,ME §7.4 (derived),DIN clip screw 1 Y
+geom,din_hole_y2,,mm,,(ext_y0 + ext_y1)/2 + din_hole_pitch/2,ME §7.4 (derived),DIN clip screw 2 Y
+geom,keyhole_y,,mm,,(ext_y0 + ext_y1)/2,ME §7.4 (derived),Keyhole Y (mid-height)
+screw,cover_screw_edge_offset,,mm,,cover_csk_d/2 + 0.1,ME §7.2 (derived),Cover screw / C-channel axis offset from the outer face (a D6.0 countersink needs 3.0)
+geom,cover_channel_land,,mm,,(wall_side - screwport_d)/2,ME §7.2 (derived),Land each side of the C-channel if it sat on the wall centreline
+geom,cover_channel_x_left,,mm,,outer_x_min + cover_screw_edge_offset,ME §7.2 (derived),Left cover C-channel / cover-screw centre X
+geom,cover_channel_x_right,,mm,,outer_x_max - cover_screw_edge_offset,ME §7.2 (derived),Right cover C-channel / cover-screw centre X
+geom,cover_channel_land_outer,,mm,,outer_x_max - (cover_channel_x_right + screwport_d/2),ME §7.2 (derived),Outer land beside the C-channel
+geom,cover_channel_land_inner,,mm,,(cover_channel_x_right - screwport_d/2) - inner_x_max,ME §7.2 (derived),Inner land beside the C-channel
+geom,cover_channel_z_floor,,mm,,inner_front_z - cover_channel_depth,ME §7.2 (derived),C-channel flat floor Z (arc centre below)
+geom,cover_channel_arc_z,,mm,,cover_channel_z_floor + screwport_d/2,ME §7.2 (derived),C-channel bottom arc centre Z
+geom,cover_screw_pitch_actual,,mm,,(ext_len - 2*cover_screw_end_margin)/(cover_screw_count - 1),ME §7.5 (derived from ext_len),Actual cover-screw pitch
+geom,cover_screw_y1,,mm,,ext_y0 + cover_screw_end_margin,ME §7.5 (derived),First cover screw Y
+geom,cover_csk_depth,,mm,,(cover_csk_d - cover_screw_d)/2,ISO 14581 (derived),Countersink depth
+geom,endplate_bottom_y0,,mm,,ext_y0 - endplate_t,derived,Bottom end-plate outer face Y
+geom,endplate_top_y1,,mm,,ext_y1 + endplate_t,derived,Top end-plate outer face Y
+geom,pedestal_h,,mm,,(pcb_to_cover - board_t) - cm5_h_above_pcb - pad_t*(1 - pad_comp),ME §7.5 (derived),Thermal pedestal height from the cover inner face
+geom,pad_installed_t,,mm,,pad_t*(1 - pad_comp),ME §8 (derived),Thermal pad installed thickness
+geom,lp_hole_d_status,,mm,,lp_d_status + lp_hole_clearance,ME §D (derived),Status light-pipe hole diameter
+geom,lp_hole_d_chan,,mm,,lp_d_chan + lp_hole_clearance,ME §D (derived),Channel light-pipe hole diameter
+geom,lp_length,,mm,,inner_front_z + cover_t - (pcb_top_z + led_h_above_pcb + lp_bottom_gap),derived,Press-fit light-pipe length (LED to cover front face)
+geom,sim_hole_w,,mm,,sim_slot_w + 2*clr_metal,ME §6 opening rule (derived),SIM slot width after clearance
+geom,sim_hole_h,,mm,,sim_slot_h + 2*clr_metal,ME §6 opening rule (derived),SIM slot height after clearance

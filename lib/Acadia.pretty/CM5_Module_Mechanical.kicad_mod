@@ -1,0 +1,104 @@
+(footprint "CM5_Module_Mechanical"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "efb52956-75c5-4fac-a13b-4134e85beb20")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CM5_Module_Mechanical"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "469dec81-e21b-4ce2-90eb-21915cc5b68c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9dbf370b-6304-4088-9426-b89e44a0e05d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b8ec095d-31d9-41aa-82e7-9ddeddfb544f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -27.5 -20)
+		(end 27.5 20)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "ec069485-9738-4ff5-a832-6e5b59bc6211")
+	)
+	(fp_rect
+		(start -27.5 -20)
+		(end 27.5 20)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b2693cc2-8b93-4d7a-9eff-9326f4ffb70a")
+	)
+	(pad "" np_thru_hole circle
+		(at -24 -16.5)
+		(size 2.7 2.7)
+		(drill 2.7)
+		(layers "F.Cu")
+		(uuid "8b714cb5-ceb4-4b78-b6e6-9a9b0d4b2862")
+	)
+	(pad "" np_thru_hole circle
+		(at -24 16.5)
+		(size 2.7 2.7)
+		(drill 2.7)
+		(layers "F.Cu")
+		(uuid "905bd137-3c8c-4db3-9c4a-d63a472d3547")
+	)
+	(pad "" np_thru_hole circle
+		(at 24 -16.5)
+		(size 2.7 2.7)
+		(drill 2.7)
+		(layers "F.Cu")
+		(uuid "c65d61b5-3e41-4289-a2bd-f80accaa0001")
+	)
+	(pad "" np_thru_hole circle
+		(at 24 16.5)
+		(size 2.7 2.7)
+		(drill 2.7)
+		(layers "F.Cu")
+		(uuid "f5461c11-1c1c-415e-89a7-14ee9bbe3ae5")
+	)
+	(embedded_fonts no)
+)

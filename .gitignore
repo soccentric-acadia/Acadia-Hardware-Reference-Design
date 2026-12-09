@@ -31,3 +31,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.log
+
+# Vendor 3D models fetched by make fetch-models
+lib/vendor-3d/

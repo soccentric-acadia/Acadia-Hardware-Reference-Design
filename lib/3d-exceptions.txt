@@ -1,0 +1,21 @@
+# Component footprints without a redistributable 3D model.
+# Custom Acadia footprints are modelled from primitives at assembly time;
+# vendor module models are fetched by make fetch-models into lib/vendor-3d/.
+Acadia:CM5_Module_Mechanical
+Acadia:DF40C-100DS-0.4V
+Acadia:DFN1006-2
+Acadia:L_CommonMode_WE_CMB
+Acadia:M2_B_Key_Socket
+Acadia:M2_LTE_Module
+Acadia:M2_M_Key_Socket
+Acadia:MEMS_Mic_LGA
+Acadia:MountingHole_FE
+Acadia:MountingHole_GND
+Acadia:PoE_PD_Module
+Acadia:Relay_G6D
+Acadia:SW_Pinhole
+Acadia:VSSOP-8_2.3x2.0mm_P0.5mm
+Acadia:nRF52840_Module
+Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical
+Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical
+TestPoint:TestPoint_Pad_D1.0mm
