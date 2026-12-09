@@ -9,10 +9,32 @@ OUT     := output
 PRODUCT := Acadia
 LAYERS  := F.Cu,In1.Cu,In2.Cu,In3.Cu,In4.Cu,B.Cu,F.Paste,B.Paste,F.SilkS,B.SilkS,F.Mask,B.Mask,Edge.Cuts
 
-.PHONY: all build check clean gen setup fetch-models enclosure enclosure-model \
+.DEFAULT_GOAL := help
+
+.PHONY: all help build check clean gen setup fetch-models enclosure enclosure-model \
         schematic pcb outputs bom reports docs cm-zip
 
 all: build
+
+help:
+	@echo "Acadia rev-A — available targets"
+	@echo ""
+	@echo "  make build       Generate schematics/PCB, all fab outputs, BOMs, 3D, enclosure"
+	@echo "  make check       Run ERC, DRC, netlist/pin-map/placement/power/library/output checks"
+	@echo "  make cm-zip      Build output/Acadia-rev-A-mfg.zip and enclosure zip"
+	@echo "  make gen         Regenerate footprints, 13 schematic sheets, PCB, project, pinout"
+	@echo "  make schematic   Generate the schematic PDF"
+	@echo "  make pcb         Regenerate the PCB only"
+	@echo "  make bom         Generate STD/FULL BOMs (CSV + XLSX)"
+	@echo "  make reports     Run ERC and DRC and write JSON/text reports"
+	@echo "  make outputs     Generate every manufacturing output"
+	@echo "  make enclosure        Build the FreeCAD model, exports and drawings"
+	@echo "  make enclosure-model  Rebuild enclosure/Acadia-Enclosure.FCStd"
+	@echo "  make setup       Check the KiCad/Python/FreeCAD toolchain"
+	@echo "  make fetch-models     Prepare the git-ignored vendor 3D model folder"
+	@echo "  make clean       Remove generated outputs and schematics"
+	@echo ""
+	@echo "Default target: help. Use 'make build' to build everything."
 
 setup:
 	$(PYTHON) -c "import pcbnew; print('pcbnew', pcbnew.Version())"
