@@ -10,7 +10,7 @@ building-automation gateway.
 | PCB | 180 × 110 mm, 6 layers, 1.6 ±0.10 mm, 359 placed parts, 388 nets |
 | Enclosure | Aluminium U-channel extrusion, 187.0 × 117.6 × 43.6 mm, IP20, DIN rail |
 | Variants | `STD` (235 fitted) and `FULL` (243 fitted) |
-| Toolchain | KiCad 9.0.9, Python 3, FreeCAD 1.0.2 |
+| Toolchain | KiCad 10.0.6, Python 3, FreeCAD 26.3 |
 
 ## Build
 
@@ -28,7 +28,7 @@ and the CM5 pin-by-pin verification (D-02).
 ## Layout
 
 ```
-Acadia.kicad_pro / .kicad_pcb / .kicad_sch     KiCad 9 project (13 hierarchical sheets)
+Acadia.kicad_pro / .kicad_pcb / .kicad_sch     KiCad 10 project (13 hierarchical sheets)
 tools/                                         generators, checks, BOM, test points
 lib/Acadia.pretty/                             project-local footprints
 pinout.yaml                                    generated connector/CM5 pin map

@@ -1,4 +1,4 @@
-"""Deterministic KiCad 9 schematic writer.
+"""Deterministic KiCad 10 schematic writer.
 
 Writes flat hierarchical sheets: every part is drawn as a rectangular symbol
 whose pads come from the real footprint, and every connected pad leaves the
@@ -188,7 +188,7 @@ def write_sheet(path: str, title: str, parts: list[dict], root_uuid: str,
         body.append(part_instance(p, pads, pins, ax, ay))
         body.append(graphics_for(p, pins, ax, ay))
 
-    txt = f'''(kicad_sch (version 20250114) (generator eeschema)
+    txt = f'''(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0")
   (uuid "{U()}")
   (paper "{paper}")
   (title_block
@@ -227,7 +227,7 @@ def write_root(path: str, root_uuid: str, sheets: list[tuple[str, str, str]]) ->
         if x > 760:
             x = 30.0
             y += 55.0
-    txt = f'''(kicad_sch (version 20250114) (generator eeschema)
+    txt = f'''(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0")
   (uuid "{root_uuid}")
   (paper "A2")
   (title_block

@@ -1,4 +1,4 @@
-# Acadia rev-A enclosure — local make targets (headless FreeCAD 1.0.x)
+# Acadia rev-A enclosure — local make targets (headless FreeCAD 26.x)
 #
 #   make -C enclosure model      rebuild Acadia-Enclosure.FCStd from an empty file
 #   make -C enclosure export     STEP/STL/BOM + fit checks (exit 1 on failure)

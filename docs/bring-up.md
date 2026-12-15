@@ -19,6 +19,6 @@
 8. Pre-compliance: emissions scan, ESD ±8 kV contact, EFT, surge.
 
 ## Zone fill / routing note
-Before fabrication: open `Acadia.kicad_pcb` in KiCad, run **Edit → Fill All Zones**
-and the signal autorouter, then re-run DRC. The headless pcbnew build used here
-cannot fill zones (D-04), so production Gerbers must be re-plotted after that step.
+Zones are filled automatically by `make gen` with KiCad 10 pcbnew. Before
+fabrication: run the signal autorouter (`tools/route.py` + Freerouting), re-run
+DRC, then re-plot the Gerbers. Full signal routing is the remaining D-03 item.

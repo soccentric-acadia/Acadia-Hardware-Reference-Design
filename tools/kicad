@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Run the pinned KiCad CLI (10.0.6) in Docker as the host user.
+set -euo pipefail
+IMAGE="${KICAD_IMAGE:-kicad/kicad:10.0.6}"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+args=()
+for a in "$@"; do
+  case "$a" in
+    "$ROOT") args+=("/work") ;;
+    "$ROOT"/*) args+=("/work/${a#"$ROOT"/}") ;;
+    *) args+=("$a") ;;
+  esac
+done
+exec docker run --rm \
+  -u "$(id -u):$(id -g)" \
+  -e HOME=/tmp/home \
+  -v "$ROOT":/work -w /work \
+  --entrypoint kicad-cli "$IMAGE" "${args[@]}"

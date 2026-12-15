@@ -782,7 +782,7 @@ connectors:
       footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
       variant: ALL
       dnp: false
-    - pin: S1
+    - pin: SH
       net: GND
       mpn: USB4105-GF-A
       footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal

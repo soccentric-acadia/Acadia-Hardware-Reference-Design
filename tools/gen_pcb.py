@@ -287,7 +287,7 @@ def main():
         add_part(p, pos[0], pos[1], p["rot"], p["side"])
 
     # --- zones ------------------------------------------------------------
-    def add_zone(layer, net, inset=0.6):
+    def add_zone(layer, net, inset=0.6, xinset=None):
         z = pcbnew.ZONE(b)
         z.SetLayer(layer)
         z.SetNet(nets[net])
@@ -295,8 +295,9 @@ def main():
         z.SetMinThickness(MM(0.15))
         o = z.Outline()
         o.NewOutline()
-        pts = [(inset, inset), (BOARD_W - inset, inset),
-               (BOARD_W - inset, BOARD_H - inset), (inset, BOARD_H - inset)]
+        xi = inset if xinset is None else xinset
+        pts = [(xi, inset), (BOARD_W - xi, inset),
+               (BOARD_W - xi, BOARD_H - inset), (xi, BOARD_H - inset)]
         for (x, y) in pts:
             o.Append(MM(x), MM(y))
         b.Add(z)
@@ -305,7 +306,8 @@ def main():
     for layer, net in ((pcbnew.F_Cu, "GND"), (pcbnew.In1_Cu, "GND"),
                        (pcbnew.In4_Cu, "GND"), (pcbnew.B_Cu, "GND"),
                        (pcbnew.In2_Cu, "+3V3_SYS"), (pcbnew.In3_Cu, "+5V_SYS")):
-        add_zone(layer, net, 0.6 if layer not in (pcbnew.In1_Cu, pcbnew.In4_Cu) else 1.0)
+        add_zone(layer, net, 0.6 if layer not in (pcbnew.In1_Cu, pcbnew.In4_Cu) else 1.0,
+                 1.7 if layer in (pcbnew.F_Cu, pcbnew.B_Cu) else 2.0)
 
     # --- stitching vias ---------------------------------------------------
     for x in range(4, int(BOARD_W) - 3, 8):

@@ -2,7 +2,7 @@
 
 Build order: `soccentric-acadia-ME-FreeCAD.md`
 Interface contract: `soccentric-acadia-interface.yaml` (schema 2, rev-A)
-Model: `enclosure/Acadia-Enclosure.FCStd` (script-built, headless FreeCAD 1.0.2)
+Model: `enclosure/Acadia-Enclosure.FCStd` (script-built, headless FreeCAD 26.3)
 Date of the recorded run: see the artefact hashes in §6 (STEP headers carry the
 export timestamp, so a re-run produces new STEP hashes with identical geometry).
 

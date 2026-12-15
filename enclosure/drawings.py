@@ -13,7 +13,7 @@ of the model solids) on an A3 sheet, exported as
 plus the assembly drawing, the exploded assembly-instruction sheet and the 1:1
 label artwork (SVG + PDF) in ../output/enclosure/labels/.
 
-Toolchain note: TechDraw can project headlessly in 1.0.2 through
+Toolchain note: TechDraw can project headlessly in 26.3 through
 `TechDraw.projectEx` and `TechDraw.projectToDXF`, but a `DrawPage` has no
 `exportPdf` without the GUI, `TechDraw.writeDXFPage` only emits the template
 frame headless, and this image has no SVG->PDF converter (`pdftoppm` only

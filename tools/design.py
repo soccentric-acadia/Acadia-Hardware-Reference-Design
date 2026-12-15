@@ -415,7 +415,7 @@ rc("C_EFDVDT", "10nF", "EFUSE_DVDT", GND, "8.4")
 rc("C_VIN1", "100uF", "VIN_SYS", GND, "8.4", kind="C1206", rating="50V")
 rc("C_VIN2", "10uF", "VIN_SYS", GND, "8.4", kind="C1206", rating="50V")
 rc("C_VIN3", "100nF", "VIN_SYS", GND, "8.4")
-q("U_VMON", "INA226AIDGSR", "Package_SO:VSSOP-10_3x3mm_P0.5mm", "8.4",
+q("U_VMON", "INA226AIDGSR", "Package_SO:MSOP-10_3x3mm_P0.5mm", "8.4",
   {"1": "VIN_SYS", "2": "VIN_SYS", "3": "VIN_SYS", "4": "GND", "5": "EC_SDA",
    "6": "EC_SCL", "7": "GND", "8": "VMON_ALERT", "9": "VIN_SYS", "10": "VIN_SYS"},
   manufacturer="TI", description="Input power monitor")
@@ -646,7 +646,7 @@ q("J_SVC", "USB4105-GF-A", "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_
           "A7": "SVC_DM", "A8": "NC_CC1", "A9": "SVC_VBUS", "A12": "GND",
           "B1": "GND", "B4": "SVC_VBUS", "B5": "SVC_CC2", "B6": "SVC_DP",
           "B7": "SVC_DM", "B8": "NC_CC2", "B9": "SVC_VBUS", "B12": "GND",
-          "S1": "GND"}, manufacturer="GCT", x=30.0, y=0.0,
+          "SH": "GND"}, manufacturer="GCT", x=30.0, y=0.0,
   anchor="edge_bottom", description="USB-C service port")
 q("U_SVCHUB", "USB2422T/MJ", "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm",
   "8.7", {"1": "SVC_VBUS", "2": "SVC_DM", "3": "SVC_DP", "4": "GND",

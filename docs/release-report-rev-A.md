@@ -5,7 +5,7 @@
 - 13 hierarchical schematic sheets, 359 placed parts, 388 nets.
 - Variants: `STD` (235 fitted parts) and `FULL` (243 fitted parts).
 - Aluminium U-channel enclosure, 187.0 × 117.6 × 43.6 mm, IP20, DIN rail.
-- Toolchain: KiCad 9.0.9, Python 3.12, FreeCAD 1.0.2.
+- Toolchain: KiCad 10.0.6, Python 3.12, FreeCAD 26.3.
 
 ## 2. Gate evidence
 | Gate | Result | Evidence |
@@ -22,9 +22,9 @@
 
 ## 3. Deviations
 See `docs/deviations.md` (D-01…D-14) and `enclosure/docs/deviations.md` (ME).
-The two material open items are **full signal routing/zone fill** (D-03/D-04) and
-the **CM5 pin-by-pin verification** (D-02). Both must be closed on a workstation
-before the first fabrication order.
+The remaining material open item is **full signal routing** (D-03) and the
+**CM5 pin-by-pin verification** (D-02). Both must be closed on a workstation
+before the first fabrication order. Zone fill now runs automatically with KiCad 10.
 
 ## 4. ⚠ items verified while building
 | Item | Result | Source |
@@ -41,7 +41,7 @@ before the first fabrication order.
 - LTC2870 mode/termination polarity.
 - Surge coordination (TVS/eFuse/buck) under IEC 61000-4-5.
 - Thermal: 33 W internal worst case; label claims 0–50 °C with derating above 25 °C.
-- Zone fill and autoroute before fabrication.
+- Full signal autoroute before fabrication.
 
 ## 6. Contract changes
 See `docs/contract-change-proposal.md` (CCP-01…CCP-06), chiefly

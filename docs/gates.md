@@ -1,6 +1,6 @@
 # Acadia rev-A — Gate record
 
-Toolchain used: KiCad 9.0.9 (`kicad-cli`, `pcbnew`), Python 3.12, FreeCAD 1.0.2.
+Toolchain used: KiCad 10.0.6 (`kicad-cli`, `pcbnew`), Python 3.12, FreeCAD 26.3.
 Commands are in `docs/toolchain.md`. All results below were produced by
 `make build` / `make check` on 2026-12-09.
 
@@ -14,7 +14,7 @@ Commands are in `docs/toolchain.md`. All results below were produced by
 | 6 | Stackup, net classes, rules | PASS | `Acadia.kicad_pro`, `Acadia.kicad_dru`, `docs/value-provenance.md` |
 | 7 | Placement vs YAML | PASS for connectors/LEDs/holes; D for M.2/SIM | `tools/check_placement.py`, `docs/deviations.md` |
 | 8 | DRC + schematic parity | PASS (routing waived) | `output/reports/drc.rpt` → 0 violations, 0 parity; full signal route is D-03 (`tools/route.py` integration point) |
-| 9 | Planes/stitching/silkscreen | PARTIAL | GND/power zones placed; headless `ZONE_FILLER` segfaults in this pcbnew build (D-04) |
+| 9 | Planes/stitching/silkscreen | PASS | GND/power zones defined and filled with KiCad 10 pcbnew (`tools/fill-zones`) |
 | 10 | Manufacturing outputs | PASS | `check_outputs.py` → 0 problems |
 | 11 | CM package + test spec + report | PASS | `output/Acadia-rev-A-mfg.zip`, `docs/test-spec.md` |
 | ME 1 | ME requirements | PASS | `enclosure/docs/requirements.md` |

@@ -5,6 +5,7 @@ import os
 import subprocess
 import sys
 
+KICAD = os.environ.get("KICAD_CLI", "kicad-cli")
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
@@ -18,7 +19,7 @@ def main():
     outdir = os.path.join(ROOT, "output", "bom")
     os.makedirs(outdir, exist_ok=True)
     base = os.path.join(outdir, "Acadia-bom-all.csv")
-    subprocess.run(["kicad-cli", "sch", "export", "bom", "-o", base,
+    subprocess.run([KICAD, "sch", "export", "bom", "-o", base,
                     "--fields", ",".join(FIELDS),
                     "--labels", ",".join(f.replace("${", "").replace("}", "")
                                          for f in FIELDS),

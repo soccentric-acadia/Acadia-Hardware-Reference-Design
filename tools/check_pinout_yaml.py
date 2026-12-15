@@ -3,6 +3,7 @@
 import os
 import re
 import sys
+import xml.etree.ElementTree as ET
 
 import yaml
 
@@ -12,17 +13,12 @@ ROOT = os.path.dirname(HERE)
 
 def parse_netlist(path):
     nets = {}
-    cur = None
-    ref_re = re.compile(r'\(node \(ref "([^"]+)"\) \(pin "([^"]+)"\)')
-    net_re = re.compile(r'\(net \(code "[^"]+"\) \(name "([^"]+)"\)')
-    for line in open(path):
-        m = net_re.search(line)
-        if m:
-            cur = m.group(1)
-            nets.setdefault(cur, set())
-        m = ref_re.search(line)
-        if m and cur:
-            nets[cur].add((m.group(1), m.group(2)))
+    root = ET.parse(path).getroot()
+    for net in root.findall(".//nets/net"):
+        name = net.get("name")
+        nets.setdefault(name, set())
+        for node in net.findall("node"):
+            nets[name].add((node.get("ref"), node.get("pin")))
     return nets
 
 

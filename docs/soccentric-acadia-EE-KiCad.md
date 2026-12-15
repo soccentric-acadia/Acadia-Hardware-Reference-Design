@@ -42,7 +42,7 @@ When a lower source disagrees with a higher one, follow the higher one and recor
 
 ### A.4 Definition of the deliverable
 At the end, the repository `Acadia-Hardware-Reference-Design` contains:
-1. KiCad 9 project at the repo root: `Acadia.kicad_pro`, `Acadia.kicad_sch` (+ hierarchical sheets), `Acadia.kicad_pcb`, project-local libraries in `lib/`.
+1. KiCad 10 project at the repo root: `Acadia.kicad_pro`, `Acadia.kicad_sch` (+ hierarchical sheets), `Acadia.kicad_pcb`, project-local libraries in `lib/`.
 2. `pinout.yaml` fully filled in (no `TBD`), `docs/datasheets.md` complete, `docs/bring-up.md` and `docs/test-spec.md` written, and the working records `docs/requirements.md`, `docs/gates.md`, `docs/deviations.md`, `docs/value-provenance.md`, `docs/contract-change-proposal.md` (or "no change"), `docs/compliance.md` and `docs/toolchain.md` complete.
 3. `make build` produces every manufacturing output (section 16) with zero manual steps, and `make check` (which you add) runs ERC, DRC and every verification script with zero errors.
 4. A release tag `rev-A` with `Acadia-rev-A-mfg.zip` attached (section 17).
@@ -54,12 +54,12 @@ At the end, the repository `Acadia-Hardware-Reference-Design` contains:
 
 | Tool | Version / how to run | Used for |
 |---|---|---|
-| KiCad | 9.0.9 via Docker image `kicad/kicad:9.0.9` (see repo `Makefile`). Run `make setup` once | ERC, DRC, all exports |
-| `kicad-cli` | `docker run --rm -u $(id -u):$(id -g) -e HOME=/tmp/home -v "$PWD":/work -w /work --entrypoint kicad-cli kicad/kicad:9.0.9 …` (the Makefile's `$(KICAD)`) | Exports and checks |
+| KiCad | 10.0.6 via Docker image `kicad/kicad:10.0.6` (see repo `Makefile`). Run `make setup` once | ERC, DRC, all exports |
+| `kicad-cli` | `docker run --rm -u $(id -u):$(id -g) -e HOME=/tmp/home -v "$PWD":/work -w /work --entrypoint kicad-cli kicad/kicad:10.0.6 …` (the Makefile's `$(KICAD)`) | Exports and checks |
 | KiCad Python (`pcbnew`) | Same image with `--entrypoint python3`. First check `python3 -c "import pcbnew; print(pcbnew.Version())"` works in the image ⚠ | PCB generation, placement, routing helpers, zone fills |
-| Schematic generators | Copy `tools/kigen.py`, `tools/kisch.py`, `tools/verify_netlist.py`, `tools/gen_pcb.py` (pattern) from `soccentric-acadia/Acadia-Edge/tools/` into this repo's `tools/` and adapt. These write KiCad 9 schematic files from Python with deterministic UUIDs | Every schematic sheet |
-| Freerouting | 2.x (Java 21) in a Docker container you add to `docker/`. Input: Specctra DSN exported with `pcbnew.ExportSpecctraDSN`; output SES imported with `pcbnew.ImportSpecctraSES` ⚠ verify API names in KiCad 9 | Routing of **non-critical** nets only (section 13) |
-| FreeCAD | 1.0.x headless (`make enclosure`) | Fit check against the enclosure (ME agent owns the model) |
+| Schematic generators | Copy `tools/kigen.py`, `tools/kisch.py`, `tools/verify_netlist.py`, `tools/gen_pcb.py` (pattern) from `soccentric-acadia/Acadia-Edge/tools/` into this repo's `tools/` and adapt. These write KiCad 10 schematic files from Python with deterministic UUIDs | Every schematic sheet |
+| Freerouting | 2.x (Java 21) in a Docker container you add to `docker/`. Input: Specctra DSN exported with `pcbnew.ExportSpecctraDSN`; output SES imported with `pcbnew.ImportSpecctraSES` ⚠ verify API names in KiCad 10 | Routing of **non-critical** nets only (section 13) |
+| FreeCAD | 26.3 headless (`make enclosure`) | Fit check against the enclosure (ME agent owns the model) |
 | Python 3 | Host or container | Verification scripts in `tools/` |
 
 Run `kicad-cli pcb export --help` and `kicad-cli sch export --help` once and record the available export formats in `docs/toolchain.md`. Use IPC-2581 and ODB++ exports if your KiCad build has them; otherwise skip them and say so in the release report.
@@ -126,7 +126,7 @@ Do the phases in order. A phase ends only when its gate passes. Write the gate r
 | Gerber X2, every copper layer incl. inner layers, paste, mask, silk, Edge.Cuts | `output/fab/gerbers/` | `kicad-cli pcb export gerbers --layers <all layers>` — **update `GERBER_LAYERS` in the Makefile to include `In1.Cu … InN.Cu`** |
 | Excellon drill (PTH and NPTH separate) + drill map PDF | `output/fab/drill/` | `kicad-cli pcb export drill --excellon-separate-th --generate-map --map-format pdf` ⚠ check flag names |
 | IPC-D-356 netlist | `output/fab/` | `kicad-cli pcb export ipcd356` if available ⚠; otherwise IPC-2581 carries the netlist |
-| IPC-2581 and/or ODB++ | `output/fab/` | if available in KiCad 9.0.9 |
+| IPC-2581 and/or ODB++ | `output/fab/` | if available in KiCad 10.0.6 |
 | Pick-and-place CSV (both sides, mm, board-origin = drill origin = lower-left) | `output/assembly/` | `kicad-cli pcb export pos --format csv --units mm --side both --use-drill-file-origin` |
 | BOM CSV + XLSX per variant | `output/bom/` | `kicad-cli sch export bom` with fields `Reference,Value,Footprint,MPN,Manufacturer,Alt MPN,Description,${QUANTITY},${DNP}` grouped by MPN; XLSX via a Python script |
 | Schematic PDF | `output/docs/` | `kicad-cli sch export pdf` |

@@ -1,10 +1,14 @@
 # Acadia rev-A — reproducible KiCad + FreeCAD build
 #
-# Host toolchain (verified): KiCad 9.0.9 (kicad-cli, pcbnew), Python 3, FreeCAD 1.0.2.
-# The EE work order allows a Docker image; this repository prefers the host tools
-# so `make build` works from a clean clone without a container runtime.
+# Pinned toolchain: KiCad 10.0.6 (Docker) and FreeCAD 26.3.
+# Schematic/PCB generation uses the host pcbnew Python API; every KiCad file is
+# then upgraded to the KiCad 10 format and all exports/checks run via the pinned
+# `kicad/kicad:10.0.6` image (tools/kicad).
 PYTHON  := python3
-KICAD   := kicad-cli
+KICAD   := $(abspath tools/kicad)
+KPY     := $(abspath tools/python-kicad)
+FILL    := $(abspath tools/fill-zones)
+export KICAD_CLI := $(KICAD)
 OUT     := output
 PRODUCT := Acadia
 LAYERS  := F.Cu,In1.Cu,In2.Cu,In3.Cu,In4.Cu,B.Cu,F.Paste,B.Paste,F.SilkS,B.SilkS,F.Mask,B.Mask,Edge.Cuts
@@ -37,9 +41,12 @@ help:
 	@echo "Default target: help. Use 'make build' to build everything."
 
 setup:
-	$(PYTHON) -c "import pcbnew; print('pcbnew', pcbnew.Version())"
-	$(KICAD) version
-	command -v freecadcmd && freecadcmd --version || true
+	@docker image inspect kicad/kicad:10.0.6 >/dev/null 2>&1 || \
+		docker pull kicad/kicad:10.0.6
+	@$(KICAD) version
+	@$(KPY) -c "import pcbnew; print('KiCad pcbnew (generator):', pcbnew.Version())"
+	@command -v freecadcmd >/dev/null && freecadcmd --version || \
+		echo "freecadcmd not found: install FreeCAD 26.3"
 
 fetch-models:
 	@mkdir -p lib/vendor-3d
@@ -48,11 +55,13 @@ fetch-models:
 
 gen: tools/design.py tools/kisch.py tools/gen_schematics.py tools/gen_footprints.py \
      tools/gen_pcb.py tools/gen_project.py tools/gen_pinout.py
-	$(PYTHON) tools/gen_footprints.py
-	$(PYTHON) tools/gen_schematics.py
-	$(PYTHON) tools/gen_pcb.py
+	$(KPY) tools/gen_footprints.py
+	$(KPY) tools/gen_schematics.py
+	$(KPY) tools/gen_pcb.py
 	$(PYTHON) tools/gen_project.py
 	$(PYTHON) tools/gen_pinout.py
+	@echo "filling zones with KiCad 10 pcbnew"
+	@$(FILL) Acadia.kicad_pcb
 
 schematic: gen
 	$(KICAD) sch export pdf -o $(OUT)/docs/schematic.pdf Acadia.kicad_sch

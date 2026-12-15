@@ -29,7 +29,7 @@ You are an autonomous mechanical-design agent. Your job is to produce a **comple
 ### A.3 Rules you must never break
 - **Every dimension lives in the `params` spreadsheet** (or is computed from it). No magic numbers inside feature definitions. Port positions are read from the interface YAML by the generator script, not typed in.
 - The model is **built entirely by script** (`enclosure/generate.py`, extended) so `make enclosure-model` rebuilds it headlessly and `make enclosure` exports and fit-checks it. You cannot use the FreeCAD GUI.
-- Use only Part primitives, booleans, extrusions of sketches built by script, and expressions (the same rule the existing `generate.py` follows), so the FCStd opens in stock FreeCAD 1.0.x.
+- Use only Part primitives, booleans, extrusions of sketches built by script, and expressions (the same rule the existing `generate.py` follows), so the FCStd opens in stock FreeCAD 26.x.
 - **Production-intent from the start**: design for the production process in section 1 (draft, wall thickness, radii, fastening), and make prototypes from the same model.
 - Never shrink a clearance below section 6 to make a part fit. If something cannot fit, log it in `docs/deviations.md` (enclosure) with the reason and the smallest change, and tell the EE side by writing the needed YAML change in `docs/yaml-change-request.md`.
 - Items marked ⚠ came from public briefs. Verify against the manufacturer drawing; correct and log in `docs/deviations.md` if wrong.
@@ -46,7 +46,7 @@ You are an autonomous mechanical-design agent. Your job is to produce a **comple
 ## B. Toolchain
 | Tool | How | Used for |
 |---|---|---|
-| FreeCAD 1.0.x | `make setup` builds the pinned image; `make enclosure-model` runs `freecadcmd enclosure/generate.py`; `make enclosure` runs `enclosure/export.py` | Model, export, checks |
+| FreeCAD 26.x | `make setup` builds the pinned image; `make enclosure-model` runs `freecadcmd enclosure/generate.py`; `make enclosure` runs `enclosure/export.py` | Model, export, checks |
 | TechDraw (headless) | `freecadcmd enclosure/drawings.py`; create `TechDraw::DrawPage` with a template, add `DrawViewPart`/`DrawViewSection`, dimensions by script, export with `TechDrawGui`-free `TechDraw.writeDXFPage` / page PDF export ⚠ (verify which export works headless in 1.0; if PDF export needs the GUI, export DXF + SVG and convert SVG→PDF with `rsvg-convert` or `cairosvg` in a container) | Drawings |
 | PyYAML | Available in the FreeCAD image or vendored | Read the interface YAML |
 | Mesh / MeshPart | Bundled | STL |

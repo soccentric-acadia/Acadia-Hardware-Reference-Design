@@ -38,6 +38,6 @@ whether it is closed. Evidence paths are relative to
 | `freecadcmd` model build, no GUI, Part primitives only | pass | `generate.py` |
 | STEP AP214 per part + assembly STEP | pass | 6 parts + assembly, `Part.export` |
 | STL at 0.05 mm linear deflection | pass | `MeshPart.meshFromShape(LinearDeflection=0.05)` |
-| TechDraw headless PDF | **fails in 1.0.2** — `TechDraw.DrawPage` has no `exportPdf` without the GUI, and `TechDraw.writeDXFPage` writes only the template frame headless | worked around: hidden-line projections from `TechDraw.projectEx` / `TechDraw.projectToDXF`, SVG + PDF written by `draw_lib.py` (pure Python, no dependencies). Documented in `drawings.py` header. |
+| TechDraw headless PDF | **fails in 26.3** — `TechDraw.DrawPage` has no `exportPdf` without the GUI, and `TechDraw.writeDXFPage` writes only the template frame headless | worked around: hidden-line projections from `TechDraw.projectEx` / `TechDraw.projectToDXF`, SVG + PDF written by `draw_lib.py` (pure Python, no dependencies). Documented in `drawings.py` header. |
 | DXF per part | pass | TechDraw entity stream, R12 wrapper; 48–166 LINE entities per part |
 | `tools/check_openings.py` (named in phase 4) | replaced | implemented as `export.py` check 3 (model-based); no file outside `enclosure/` was created or modified |

@@ -1,27 +1,25 @@
 (footprint "CM5_Module_Mechanical"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "efb52956-75c5-4fac-a13b-4134e85beb20")
+		(uuid "a75dba2a-622a-4880-99f5-e2f560ecd09c")
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.15)
 			)
 		)
 	)
 	(property "Value" "CM5_Module_Mechanical"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "469dec81-e21b-4ce2-90eb-21915cc5b68c")
+		(uuid "7426be6a-88c7-4586-b3b0-3965842639a4")
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.15)
 			)
 		)
 	)
@@ -29,11 +27,10 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9dbf370b-6304-4088-9426-b89e44a0e05d")
+		(uuid "c38b21de-69fa-45bc-8678-2f7dc62b156f")
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.15)
 			)
 		)
 	)
@@ -41,15 +38,15 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b8ec095d-31d9-41aa-82e7-9ddeddfb544f")
+		(uuid "da40e9ea-5bd3-42ce-ae6a-b6b45fb98014")
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.15)
 			)
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -27.5 -20)
 		(end 27.5 20)
@@ -59,7 +56,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "ec069485-9738-4ff5-a832-6e5b59bc6211")
+		(uuid "df0ed413-44b5-4686-81ad-1a94d29915d6")
 	)
 	(fp_rect
 		(start -27.5 -20)
@@ -70,35 +67,35 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "b2693cc2-8b93-4d7a-9eff-9326f4ffb70a")
+		(uuid "23261152-83bb-48bc-b243-51039584b5bc")
 	)
 	(pad "" np_thru_hole circle
 		(at -24 -16.5)
 		(size 2.7 2.7)
 		(drill 2.7)
 		(layers "F.Cu")
-		(uuid "8b714cb5-ceb4-4b78-b6e6-9a9b0d4b2862")
+		(uuid "f327c4ea-562c-4cad-a0cf-9b4751ccd1e6")
 	)
 	(pad "" np_thru_hole circle
 		(at -24 16.5)
 		(size 2.7 2.7)
 		(drill 2.7)
 		(layers "F.Cu")
-		(uuid "905bd137-3c8c-4db3-9c4a-d63a472d3547")
+		(uuid "42e0a519-7ac1-4fb3-8fa2-4907765d74a8")
 	)
 	(pad "" np_thru_hole circle
 		(at 24 -16.5)
 		(size 2.7 2.7)
 		(drill 2.7)
 		(layers "F.Cu")
-		(uuid "c65d61b5-3e41-4289-a2bd-f80accaa0001")
+		(uuid "e65fb31d-f856-4f32-99bf-d448f46fbf75")
 	)
 	(pad "" np_thru_hole circle
 		(at 24 16.5)
 		(size 2.7 2.7)
 		(drill 2.7)
 		(layers "F.Cu")
-		(uuid "f5461c11-1c1c-415e-89a7-14ee9bbe3ae5")
+		(uuid "044326d8-ef95-4183-bcba-906a2ae14c03")
 	)
 	(embedded_fonts no)
 )

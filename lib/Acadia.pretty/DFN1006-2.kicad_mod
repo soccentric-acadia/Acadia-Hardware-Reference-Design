@@ -1,27 +1,25 @@
 (footprint "DFN1006-2"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "c7c172f6-5948-444f-95d2-a8cf2a3ad028")
+		(uuid "8cf13fcc-b7ff-417d-a9b2-a051c5aea5f1")
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.15)
 			)
 		)
 	)
 	(property "Value" "DFN1006-2"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "f8e650b0-a326-487c-b848-cca6386f4cb1")
+		(uuid "d4b6838f-891b-49f2-adee-885ddba9212c")
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.15)
 			)
 		)
 	)
@@ -29,11 +27,10 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "72118121-9b76-4aca-86be-445c2363c109")
+		(uuid "bdef8bfd-f696-437a-b460-ce049fff128b")
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.15)
 			)
 		)
 	)
@@ -41,15 +38,15 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a4c6dada-9609-4671-b472-993bc37ac6ee")
+		(uuid "01c54399-ec75-4bc8-b05a-7388eb62700a")
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.15)
 			)
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -0.6 -0.35)
 		(end 0.6 0.35)
@@ -59,7 +56,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "5c4cb0e1-4d23-4ffe-bd2f-30f908fded8a")
+		(uuid "511fab7e-a406-477b-9ad0-36b8267bd310")
 	)
 	(fp_rect
 		(start -0.6 -0.35)
@@ -70,21 +67,21 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "7869f1ed-67e9-4378-927f-a9678edb7cc5")
+		(uuid "4263a4cb-c85b-4ce1-a7ee-8b129568068d")
 	)
 	(pad "1" smd rect
 		(at -0.35 0)
 		(size 0.4 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "b8a4143b-8c40-46e6-96c4-e25cc9e41b7f")
+		(uuid "028281a8-25b7-4514-9ea5-57bcbcbd31af")
 	)
 	(pad "2" smd rect
 		(at 0.35 0)
 		(size 0.4 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(thermal_bridge_angle 45)
-		(uuid "69d8b442-4a43-4568-9f13-9f34f9f7c50c")
+		(uuid "61148002-776f-48c5-ae50-2fd7467e6a86")
 	)
 	(embedded_fonts no)
 )

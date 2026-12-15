@@ -2,20 +2,23 @@
 
 | Tool | Version | Command |
 |---|---|---|
-| KiCad CLI | 9.0.9 | `kicad-cli` |
-| KiCad Python | 9.0.9 (`pcbnew`) | `python3 -c "import pcbnew; print(pcbnew.Version())"` |
+| KiCad CLI | 10.0.6 | `tools/kicad` → `kicad/kicad:10.0.6` container |
+| KiCad Python (host generator) | 9.0.9 | `python3 -c "import pcbnew; print(pcbnew.Version())"` |
+| KiCad Python (fill/checks) | 10.0.6 | `tools/fill-zones` and the CLI container |
 | Python | 3.12 | `python3` |
-| FreeCAD | 1.0.2 | `freecadcmd` |
+| FreeCAD | 26.3 | `freecadcmd` (or `FREECAD=/path/to/freecadcmd`) |
 | PyYAML | 6.x | `python3 -c "import yaml"` |
 
-The EE work order permits the `kicad/kicad:9.0.9` Docker image. The host tools
-are used here because they are the same KiCad version and the build must run
-from a clean clone without a container runtime.
+KiCad file formats are upgraded to the KiCad 10 revisions on every `make gen`:
+`.kicad_sch` `20260306` and `.kicad_pcb` `20260206`.  The host `pcbnew` 9 API is
+used only to write the generated board/geometry; all ERC, DRC, exports and zone
+fill run with KiCad 10.0.6 in Docker.
 
 ## Commands
 ```sh
-make setup      # print tool versions
-make gen        # footprints, 13 schematic sheets, PCB, project, pinout
+make setup      # pull/check KiCad 10.0.6, print tool versions
+make gen        # footprints, 13 schematic sheets, PCB, project, pinout,
+                # KiCad-10 upgrade + zone fill
 make build      # all manufacturing outputs + enclosure model/exports/drawings
 make check      # ERC, DRC, netlist/placement/power/library/output checks
 make cm-zip     # build output/Acadia-rev-A-mfg.zip
@@ -27,10 +30,9 @@ ipcd356, odb, pdf, ply, pos, step, stl, svg, vrml, xao.
 `kicad-cli sch export` supports: bom, dxf, hpgl, netlist, pdf, ps, python-bom, svg.
 
 ## Known toolchain limits
-- `pcbnew.ZONE_FILLER.Fill()` segfaults headless with this pcbnew build
-  (reproduced on a two-pad board). Zones are created but not filled; run zone
-  fill in the KiCad GUI or on a workstation before fabrication.
-- TechDraw PDF export is not available headless in FreeCAD 1.0.2; the ME
+- Zones are filled with KiCad 10 pcbnew (`tools/fill-zones`); KiCad 9 headless
+  `ZONE_FILLER` crashed, which is why the pinned fill step exists.
+- TechDraw PDF export is not available headless even in FreeCAD 26.3; the ME
   scripts use `TechDraw.projectEx`/`projectToDXF` and a vector SVG/PDF writer
   (`enclosure/draw_lib.py`).
 - No openpyxl/xlsxwriter; `tools/xlsx.py` writes the BOM XLSX directly.

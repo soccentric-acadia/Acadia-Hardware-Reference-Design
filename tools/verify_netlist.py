@@ -4,7 +4,9 @@ import os
 import re
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 
+KICAD = os.environ.get("KICAD_CLI", "kicad-cli")
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
@@ -12,25 +14,20 @@ import design  # noqa: E402
 
 
 def export_netlist(path):
-    subprocess.run(["kicad-cli", "sch", "export", "netlist", "--format",
-                    "kicadsexpr", "-o", path, os.path.join(ROOT, "Acadia.kicad_sch")],
+    subprocess.run([KICAD, "sch", "export", "netlist", "--format",
+                    "kicadxml", "-o", path, os.path.join(ROOT, "Acadia.kicad_sch")],
                    check=True, stdout=subprocess.DEVNULL)
 
 
 def parse_netlist(path):
+    """Parse the KiCad XML netlist (stable across KiCad 9/10)."""
     nets = {}
-    cur = None
-    ref_re = re.compile(r'\(node \(ref "([^"]+)"\) \(pin "([^"]+)"\)')
-    net_re = re.compile(r'\(net \(code "[^"]+"\) \(name "([^"]+)"\)')
-    for line in open(path):
-        m = net_re.search(line)
-        if m:
-            cur = m.group(1)
-            nets.setdefault(cur, set())
-            continue
-        m = ref_re.search(line)
-        if m and cur:
-            nets[cur].add((m.group(1), m.group(2)))
+    root = ET.parse(path).getroot()
+    for net in root.findall(".//nets/net"):
+        name = net.get("name")
+        nets.setdefault(name, set())
+        for node in net.findall("node"):
+            nets[name].add((node.get("ref"), node.get("pin")))
     return nets
 
 
