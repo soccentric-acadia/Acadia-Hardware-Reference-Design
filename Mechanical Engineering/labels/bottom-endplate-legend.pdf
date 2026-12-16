@@ -1,0 +1,46 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 538.5827 123.5906] /Resources << /Font << /F1 3 0 R >> /ProcSet [/PDF] >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 650 >>
+stream
+q 2.8346457 0 0 2.8346457 0 0 cm
+BT /F1 2.200 Tf 3.260 36.400 Td (24 V DC - NO AC) Tj ET
+BT /F1 1.700 Tf 1.552 33.200 Td (24V DC  + - FE  \(no AC\)) Tj ET
+BT /F1 1.700 Tf 26.668 34.350 Td (SERVICE) Tj ET
+BT /F1 1.700 Tf 43.216 32.800 Td (ETH / PoE) Tj ET
+BT /F1 1.700 Tf 62.668 32.800 Td (USB 3.0) Tj ET
+BT /F1 1.700 Tf 83.644 33.650 Td (HDMI 0) Tj ET
+BT /F1 1.700 Tf 107.144 33.650 Td (HDMI 1) Tj ET
+BT /F1 2.000 Tf 122.820 31.200 Td (PWR) Tj ET
+BT /F1 2.000 Tf 133.000 30.000 Td (BOOT) Tj ET
+BT /F1 1.700 Tf 136.712 32.700 Td (AI1 AI2 ? AI3 AI4 ? AO1 AO2 ? 1W 3V3 ?) Tj ET
+BT /F1 2.400 Tf 73.496 3.000 Td (Acadia rev-A    SN: ____________) Tj ET
+Q
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000370 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1071
+%%EOF

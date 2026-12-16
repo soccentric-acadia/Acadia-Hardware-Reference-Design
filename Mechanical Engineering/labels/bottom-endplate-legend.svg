@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="190mm" height="43.6mm" viewBox="0 0 190 43.6">
+<g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="black" font-family="Helvetica, Arial, sans-serif">
+<text x="12.500" y="7.200" font-size="2.2" text-anchor="middle" font-weight="bold" fill="black" stroke="none">24 V DC - NO AC</text>
+<text x="12.500" y="10.400" font-size="1.7" text-anchor="middle" fill="black" stroke="none">24V DC  + - FE  (no AC)</text>
+<text x="30.000" y="9.250" font-size="1.7" text-anchor="middle" fill="black" stroke="none">SERVICE</text>
+<text x="47.500" y="10.800" font-size="1.7" text-anchor="middle" fill="black" stroke="none">ETH / PoE</text>
+<text x="66.000" y="10.800" font-size="1.7" text-anchor="middle" fill="black" stroke="none">USB 3.0</text>
+<text x="86.500" y="9.950" font-size="1.7" text-anchor="middle" fill="black" stroke="none">HDMI 0</text>
+<text x="110.000" y="9.950" font-size="1.7" text-anchor="middle" fill="black" stroke="none">HDMI 1</text>
+<text x="124.500" y="12.400" font-size="2" text-anchor="middle" fill="black" stroke="none">PWR</text>
+<text x="133.000" y="13.600" font-size="2" text-anchor="start" fill="black" stroke="none">BOOT</text>
+<text x="154.800" y="10.900" font-size="1.7" text-anchor="middle" fill="black" stroke="none">AI1 AI2 ⏚ AI3 AI4 ⏚ AO1 AO2 ⏚ 1W 3V3 ⏚</text>
+<text x="95.000" y="40.600" font-size="2.4" text-anchor="middle" fill="black" stroke="none">Acadia rev-A    SN: ____________</text>
+</g></svg>

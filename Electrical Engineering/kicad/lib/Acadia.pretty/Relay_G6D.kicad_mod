@@ -1,0 +1,127 @@
+(footprint "Relay_G6D"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "28f7873e-12b7-4c9b-8590-11b3d2200040")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Relay_G6D"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ca5b6152-356f-40ed-b451-e55bc9202ff2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0e11828c-b5b5-4f72-a760-edffcb089c91")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8565a443-e9db-4b78-8321-940ec358d7ee")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -8.75 -3.25)
+		(end 8.75 3.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "48e202cd-fced-4046-a44f-ed3032e74927")
+	)
+	(fp_rect
+		(start -9 -3.5)
+		(end 9 3.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "75bef5cd-9f73-455c-9da7-6d70e929fe8e")
+	)
+	(fp_rect
+		(start -8.75 -3.25)
+		(end 8.75 3.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "68a424be-3ef0-45b5-8abc-20515969c9ee")
+	)
+	(pad "1" thru_hole circle
+		(at -7.62 2.54)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "839b32b1-4175-452c-aeaf-22ec75cdc490")
+	)
+	(pad "3" thru_hole circle
+		(at -5.08 -2.54)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2b9ad1e5-a968-413b-b38d-626419e3e199")
+	)
+	(pad "5" thru_hole circle
+		(at 2.54 2.54)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e3c0af70-685c-4bdd-ae75-a1718575ea53")
+	)
+	(pad "7" thru_hole circle
+		(at 7.62 2.54)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6fa3b6ed-ae5d-4c5a-83ba-fde1cc2c22f4")
+	)
+	(embedded_fonts no)
+	(model "/repo/platforms/acadia/build/.work/kicad/lib/Acadia.3dshapes/Relay_G6D.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

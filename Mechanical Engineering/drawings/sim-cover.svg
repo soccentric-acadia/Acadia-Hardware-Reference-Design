@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="black" font-family="Helvetica, Arial, sans-serif">
+<polygon points="8.000,289.000 412.000,289.000 412.000,8.000 8.000,8.000" stroke-width="0.5" fill="none" stroke="black"/>
+<polygon points="262.000,289.000 412.000,289.000 412.000,247.000 262.000,247.000" stroke-width="0.4" fill="none" stroke="black"/>
+<line x1="262.000" y1="256.000" x2="412.000" y2="256.000" stroke-width="0.25"/>
+<line x1="262.000" y1="267.000" x2="412.000" y2="267.000" stroke-width="0.25"/>
+<line x1="362.000" y1="289.000" x2="362.000" y2="256.000" stroke-width="0.25"/>
+<text x="264.000" y="253.000" font-size="3.4" text-anchor="start" fill="black" stroke="none">Acadia rev-A / SIM cover</text>
+<text x="264.000" y="272.000" font-size="2.8" text-anchor="start" fill="black" stroke="none">Part no.  ACA-ME-005</text>
+<text x="264.000" y="277.000" font-size="2.6" text-anchor="start" fill="black" stroke="none">Material  5052-H32 1.0 mm</text>
+<text x="264.000" y="282.000" font-size="2.6" text-anchor="start" fill="black" stroke="none">Finish    bead blast + black anodise</text>
+<text x="264.000" y="287.000" font-size="2.6" text-anchor="start" fill="black" stroke="none">Tolerance ISO 2768-mK   edge break 0.4 mm</text>
+<text x="364.000" y="272.000" font-size="2.6" text-anchor="start" fill="black" stroke="none">Scale 5:1</text>
+<text x="364.000" y="277.000" font-size="2.6" text-anchor="start" fill="black" stroke="none">Rev rev-A</text>
+<text x="364.000" y="282.000" font-size="2.6" text-anchor="start" fill="black" stroke="none">Sheet 1 / 1</text>
+<text x="364.000" y="287.000" font-size="2.4" text-anchor="start" fill="black" stroke="none">Drawn  ME agent (script)</text>
+<text x="10.000" y="19.400" font-size="2.8" text-anchor="start" font-weight="bold" fill="black" stroke="none">NOTES</text>
+<text x="10.000" y="24.000" font-size="2.4" text-anchor="start" fill="black" stroke="none">1. Card pocket 0.7 mm deep on the inside face; the latched card stands 0.5 mm proud.</text>
+<text x="10.000" y="28.200" font-size="2.4" text-anchor="start" fill="black" stroke="none">2. 2x D2.2 clearance for M2x6 into the clinch nuts in the top plate.</text>
+<text x="10.000" y="32.400" font-size="2.4" text-anchor="start" fill="black" stroke="none">3. Edge break 0.4 mm all round.</text>
+<text x="20.000" y="12.000" font-size="4.5" text-anchor="start" font-weight="bold" fill="black" stroke="none">SIM COVER</text>
+<polyline points="35.000,132.000 35.000,112.000 35.000,92.000" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="35.000,92.000 80.000,92.000 125.000,92.000" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="35.000,132.000 36.250,130.750 37.500,129.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="37.500,129.500 37.500,112.000 37.500,94.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="35.000,92.000 36.250,93.250 37.500,94.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="35.000,132.000 51.250,132.000 67.500,132.000" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="92.500,132.000 80.000,132.000 67.500,132.000" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="92.500,132.000 108.750,132.000 125.000,132.000" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="37.500,94.500 80.000,94.500 122.500,94.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="125.000,92.000 123.750,93.250 122.500,94.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="125.000,132.000 125.000,112.000 125.000,92.000" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="67.500,129.500 67.500,130.750 67.500,132.000" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="37.500,129.500 52.500,129.500 67.500,129.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="67.500,127.000 67.500,128.250 67.500,129.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="67.500,127.000 80.000,127.000 92.500,127.000" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="92.500,127.000 92.500,128.250 92.500,129.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="92.500,129.500 107.500,129.500 122.500,129.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="122.500,129.500 122.500,112.000 122.500,94.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="47.500,106.500 48.075,106.530 48.644,106.620 49.200,106.769 49.737,106.975 50.250,107.237 50.733,107.550 51.180,107.913 51.587,108.320 51.950,108.767 52.263,109.250 52.525,109.763 52.731,110.300 52.880,110.856 52.970,111.425 53.000,112.000 52.970,112.575 52.880,113.144 52.731,113.700 52.525,114.237 52.263,114.750 51.950,115.233 51.587,115.680 51.180,116.087 50.733,116.450 50.250,116.763 49.737,117.025 49.200,117.231 48.644,117.380 48.075,117.470 47.500,117.500 46.925,117.470 46.356,117.380 45.800,117.231 45.263,117.025 44.750,116.763 44.267,116.450 43.820,116.087 43.413,115.680 43.050,115.233 42.737,114.750 42.475,114.237 42.269,113.700 42.120,113.144 42.030,112.575 42.000,112.000 42.030,111.425 42.120,110.856 42.269,110.300 42.475,109.763 42.737,109.250 43.050,108.767 43.413,108.320 43.820,107.913 44.267,107.550 44.750,107.237 45.263,106.975 45.800,106.769 46.356,106.620 46.925,106.530 47.500,106.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="112.500,106.500 113.075,106.530 113.644,106.620 114.200,106.769 114.737,106.975 115.250,107.237 115.733,107.550 116.180,107.913 116.587,108.320 116.950,108.767 117.263,109.250 117.525,109.763 117.731,110.300 117.880,110.856 117.970,111.425 118.000,112.000 117.970,112.575 117.880,113.144 117.731,113.700 117.525,114.237 117.263,114.750 116.950,115.233 116.587,115.680 116.180,116.087 115.733,116.450 115.250,116.763 114.737,117.025 114.200,117.231 113.644,117.380 113.075,117.470 112.500,117.500 111.925,117.470 111.356,117.380 110.800,117.231 110.263,117.025 109.750,116.763 109.267,116.450 108.820,116.087 108.413,115.680 108.050,115.233 107.737,114.750 107.475,114.237 107.269,113.700 107.120,113.144 107.030,112.575 107.000,112.000 107.030,111.425 107.120,110.856 107.269,110.300 107.475,109.763 107.737,109.250 108.050,108.767 108.413,108.320 108.820,107.913 109.267,107.550 109.750,107.237 110.263,106.975 110.800,106.769 111.356,106.620 111.925,106.530 112.500,106.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="92.500,129.500 92.500,130.750 92.500,132.000" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="125.000,132.000 123.750,130.750 122.500,129.500" stroke-width="0.35" fill="none" stroke="black"/>
+<text x="80.000" y="54.000" font-size="3" text-anchor="middle" fill="black" stroke="none">outside (from +Y)</text>
+<polyline points="200.000,116.500 200.000,113.250 200.000,110.000" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="240.000,116.500 220.000,116.500 200.000,116.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="240.000,116.500 240.000,113.250 240.000,110.000" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="200.000,110.000 201.250,108.750 202.500,107.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="240.000,110.000 220.000,110.000 200.000,110.000" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="237.500,107.500 220.000,107.500 202.500,107.500" stroke-width="0.35" fill="none" stroke="black"/>
+<polyline points="240.000,110.000 238.750,108.750 237.500,107.500" stroke-width="0.35" fill="none" stroke="black"/>
+<text x="220.000" y="54.000" font-size="3" text-anchor="middle" fill="black" stroke="none">section A-A (from +X)</text>
+<line x1="35.000" y1="141.000" x2="125.000" y2="141.000" stroke-width="0.2"/>
+<line x1="35.000" y1="142.200" x2="35.000" y2="139.800" stroke-width="0.2"/>
+<line x1="125.000" y1="142.200" x2="125.000" y2="139.800" stroke-width="0.2"/>
+<polygon points="35.000,141.000 36.568,140.682 36.568,141.318" stroke-width="0.2" fill="black" stroke="black"/>
+<polygon points="125.000,141.000 123.432,141.318 123.432,140.682" stroke-width="0.2" fill="black" stroke="black"/>
+<text x="80.000" y="140.100" font-size="2.8" text-anchor="middle" fill="black" stroke="none">18.0</text>
+<line x1="26.000" y1="132.000" x2="26.000" y2="92.000" stroke-width="0.2"/>
+<line x1="24.800" y1="132.000" x2="27.200" y2="132.000" stroke-width="0.2"/>
+<line x1="24.800" y1="92.000" x2="27.200" y2="92.000" stroke-width="0.2"/>
+<polygon points="26.000,132.000 25.682,130.432 26.318,130.432" stroke-width="0.2" fill="black" stroke="black"/>
+<polygon points="26.000,92.000 26.318,93.568 25.682,93.568" stroke-width="0.2" fill="black" stroke="black"/>
+<text x="25.100" y="112.000" font-size="2.8" text-anchor="middle" transform="rotate(-90 25.100 112.000)" fill="black" stroke="none">8.0</text>
+<line x1="200.000" y1="130.500" x2="240.000" y2="130.500" stroke-width="0.2"/>
+<line x1="200.000" y1="131.700" x2="200.000" y2="129.300" stroke-width="0.2"/>
+<line x1="240.000" y1="131.700" x2="240.000" y2="129.300" stroke-width="0.2"/>
+<polygon points="200.000,130.500 201.568,130.182 201.568,130.818" stroke-width="0.2" fill="black" stroke="black"/>
+<polygon points="240.000,130.500 238.432,130.818 238.432,130.182" stroke-width="0.2" fill="black" stroke="black"/>
+<text x="220.000" y="129.600" font-size="2.8" text-anchor="middle" fill="black" stroke="none">8.0</text>
+<line x1="186.000" y1="116.500" x2="186.000" y2="107.500" stroke-width="0.2"/>
+<line x1="184.800" y1="116.500" x2="187.200" y2="116.500" stroke-width="0.2"/>
+<line x1="184.800" y1="107.500" x2="187.200" y2="107.500" stroke-width="0.2"/>
+<polygon points="186.000,116.500 185.682,114.932 186.318,114.932" stroke-width="0.2" fill="black" stroke="black"/>
+<polygon points="186.000,107.500 186.318,109.068 185.682,109.068" stroke-width="0.2" fill="black" stroke="black"/>
+<text x="185.100" y="112.000" font-size="2.8" text-anchor="middle" transform="rotate(-90 185.100 112.000)" fill="black" stroke="none">1.8</text>
+<line x1="115.000" y1="112.000" x2="127.000" y2="94.000" stroke-width="0.2"/>
+<polygon points="115.000,112.000 115.605,110.519 116.134,110.872" stroke-width="0.2" fill="black" stroke="black"/>
+<text x="127.800" y="93.300" font-size="2.8" text-anchor="start" fill="black" stroke="none">2x D2.2 thru</text>
+<line x1="220.000" y1="110.000" x2="230.000" y2="90.000" stroke-width="0.2"/>
+<polygon points="220.000,110.000 220.417,108.455 220.986,108.740" stroke-width="0.2" fill="black" stroke="black"/>
+<text x="230.800" y="89.300" font-size="2.8" text-anchor="start" fill="black" stroke="none">card pocket 13 x 4 x 0.7 on the inside face</text>
+</g></svg>

@@ -1,0 +1,22 @@
+item,qty,ref,description,material_process,finish,mpn_supplier,notes
+1,1,Extrusion,"Finned U-channel extrusion (6.5 mm walls, 5 side fins/side, PCB guide slots with lead-in chamfers, on-axis C-channels, DIN clip pocket, reinforced keyholes)","6063-T5 extrusion, cut 113.6 mm, CNC secondary ops","Bead blast + Type II black anodise 10-15 um, mask Bond_* faces",custom die (rev-B),symmetric 1.95 mm C-channel lands (fixes DEV-01/02)
+2,1,FrontCover,"Finned heatsink front cover (58 vertical fins, stepped CM5 thermal spreader, 2 sculpted recessed LED bezels, 19 light-pipe holes)",6061-T6 CNC finned heatsink cover from 30 mm billet,"Bead blast + Type II clear/titanium anodise, mask bonding strips & pedestal",custom,class A cosmetic face + passive thermal architecture
+3,1,EndPlateTop,"Interlocked top end plate: rabbet lips, I/O eyebrows, 6 chamfered openings, 4 x SMA D-holes, stepped flush SIM recess",6061-T6 CNC machined from 6.0 mm plate,Bead blast + Type II black anodise,custom,UV-printed white legends
+4,1,EndPlateBottom,"Interlocked bottom end plate: rabbet lips, I/O eyebrows, chamfered openings, round SW_PWR bore + shoulder, tapered SW_SVC pinhole",6061-T6 CNC machined from 6.0 mm plate,Bead blast + Type II black anodise,custom,UV-printed white legends
+5,1,SimCover,Flush-nested nano-SIM cover (1.8 mm) with card pocket and pry notch,6061-T6 CNC,Bead blast + Type II black anodise,custom,seats 0.4 mm into top end-plate recess
+6,1,PwrPlunger,Stepped POM power button plunger with captive retention collar,"POM (acetal), CNC turned",none (black POM),custom,0.3 mm gap to SW_PWR actuator; seats in D7.4 shoulder
+7,8,SC_COVER_*,Cover screw M3x8 ISO 14581 flat countersunk Torx T10,stainless A2,passivated,"ISO 14581 M3x8 A2, thread-forming (DIN 7500 CE)",5.0 mm engagement in the C-channel; 0.8 Nm
+8,8,SC_ENDPLATE_*,End-plate screw M3x8 ISO 14581 A2 (2 with serrated washer),stainless A2,passivated,ISO 14581 M3x8 A2,6.0 mm engagement; 2 diagonal bonding screws
+9,2,SC_RIB1/2,"Rib screw M3x8 ISO 7380 A2 + M3 serrated washer (H1/H2, FE bond)",stainless A2,passivated,ISO 7380 M3x8 A2,5.8 mm engagement; 0.8 Nm
+10,2,SC_DIN1/2,DIN clip screw M4x6 ISO 7380 A2,stainless A2,passivated,ISO 7380 M4x6 A2,6.0 mm engagement in the 6.5 mm boss band; 1.5 Nm
+11,2,SC_SIM1/2,SIM cover screw M2x6 (through SimCover + plate into a clinch nut),stainless A2,passivated,ISO 7045 M2x6 A2,clinch nut gives 4.4 mm threaded engagement
+12,2,Nut_SIM1/2,M2 self-clinching nut in the 2.0 mm top plate,"steel, zinc plated",trivalent passivate,PEM S-M2-0 or equivalent,required by check 11
+13,1,DinClip,"DIN rail clip TS35 (EN 60715) for 7.5 and 15 mm rail, screw mount",PA66 / POM with steel spring,-,Phoenix Contact / Bopla 1455DIN-class (verify drawing),verify MPN + drawing before release
+14,5,LightPipe_status,"Light pipe D3.0 x 29.3 mm, press fit, flat top",PC (clear),-,Bivar VLP-xxx-1-F or equivalent,status LEDs LED_PWR..LED_LTE
+15,14,LightPipe_channel,"Light pipe D2.0 x 29.3 mm, press fit, flat top",PC (clear),-,Bivar VLP-xxx-2 / Lumex equivalent,"DI1-8, R1-4, SER, CAN"
+16,1,ThermalPad,"Thermal pad 22 x 22 x 1.0 mm, >= 3 W/mK, Shore 00 <= 50",silicone gap pad,-,Bergquist GAP PAD TGP 3000 / Laird Tflex 300,installed at 0.7 mm = 30 % compression
+17,4,SmaBulkhead_ANT1..4,SMA / RP-SMA female bulkhead + U.FL pigtail (150/150/150/200 mm),"brass, gold plated",-,per EE antenna list,"nut A/F 8, D-cut 6.4 x 5.8"
+18,1,RatingLabel,"Rating label, right side wall (polyester, UL 969)",polyester,-,Brady B-423 / 3M 7871,"12-30 V DC, 60 W, 24 V AC not supported, IP20, 0-50 C"
+19,1,FrontLabel,"Front label in the 0.2 mm cover recess (polyester, 0.2 mm, UL 969)",polyester,-,custom print,LED legends per YAML
+20,4,RubberFeet,"Rubber foot 3M SJ5302 (desk use, optional)",PU,-,3M SJ5302,optional
+21,6,TerminalPlugs,"Pluggable terminal plugs (shipped with the unit, not part of the enclosure)",-,-,per EE BOM,modelled for clearance only

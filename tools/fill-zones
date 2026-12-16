@@ -1,9 +1,0 @@
-#!/usr/bin/env bash
-# Fill zones with KiCad 10 pcbnew in the pinned container.
-set -euo pipefail
-IMAGE="${KICAD_IMAGE:-kicad/kicad:10.0.6}"
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-exec docker run --rm \
-  -u "$(id -u):$(id -g)" -e HOME=/tmp/home \
-  -v "$ROOT":/work -w /work \
-  --entrypoint python3 "$IMAGE" /work/tools/fill_zones.py "$@"

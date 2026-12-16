@@ -1,0 +1,50 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 198.4252 90.7087] /Resources << /Font << /F1 3 0 R >> /ProcSet [/PDF] >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 689 >>
+stream
+q 2.8346457 0 0 2.8346457 0 0 cm
+0.200 w
+0.300 0.300 m
+69.700 0.300 l
+69.700 31.700 l
+0.300 31.700 l
+h
+S
+BT /F1 3.000 Tf 2.000 28.000 Td (Acadia  building automation gateway) Tj ET
+BT /F1 2.400 Tf 2.000 24.700 Td (12-30 V DC, 60 W   \(24 V AC NOT supported\)) Tj ET
+BT /F1 2.400 Tf 2.000 21.400 Td (IP20  |  0-50 degC ambient) Tj ET
+BT /F1 2.200 Tf 2.000 18.100 Td (Full load derates above 25 degC) Tj ET
+BT /F1 2.200 Tf 2.000 14.800 Td (CE  UKCA  FCC  WEEE   [RoHS]) Tj ET
+BT /F1 2.000 Tf 2.000 11.500 Td (Contains FCC ID: ____________) Tj ET
+BT /F1 2.000 Tf 2.000 8.200 Td (Soccentric  |  www.example.com/support) Tj ET
+BT /F1 2.000 Tf 2.000 4.900 Td (SN: ______________  rev A) Tj ET
+Q
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000369 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1109
+%%EOF

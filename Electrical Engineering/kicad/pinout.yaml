@@ -1,0 +1,2587 @@
+product: Acadia
+revision: rev-A
+generated: '2026-12-08'
+connectors:
+  J_PWR:
+    ref: J12
+    description: 24 V DC input
+    mpn: MSTBA 2,5/3-G-5,08 (1757255)
+    footprint: Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal
+    pins:
+    - pin: '1'
+      net: VIN_CONN
+      mpn: MSTBA 2,5/3-G-5,08 (1757255)
+      footprint: Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: VIN_RTN
+      mpn: MSTBA 2,5/3-G-5,08 (1757255)
+      footprint: Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: FE
+      mpn: MSTBA 2,5/3-G-5,08 (1757255)
+      footprint: Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal
+      variant: ALL
+      dnp: false
+  J_SER:
+    ref: J22
+    description: ''
+    mpn: MC 1,5/4-G-3,5
+    footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal
+    pins:
+    - pin: '1'
+      net: SER_A_TXD
+      mpn: MC 1,5/4-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SER_B_RXD
+      mpn: MC 1,5/4-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SER_SHLD
+      mpn: MC 1,5/4-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND_ISO_SER
+      mpn: MC 1,5/4-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+  J_CAN:
+    ref: J21
+    description: ''
+    mpn: MC 1,5/4-G-3,5
+    footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal
+    pins:
+    - pin: '1'
+      net: CAN_H
+      mpn: MC 1,5/4-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CAN_L
+      mpn: MC 1,5/4-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: CAN_SHLD
+      mpn: MC 1,5/4-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND_ISO_CAN
+      mpn: MC 1,5/4-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+  J_DI:
+    ref: J23
+    description: ''
+    mpn: MC 1,5/10-G-3,5
+    footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal
+    pins:
+    - pin: '1'
+      net: DI1_IN
+      mpn: MC 1,5/10-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: DI2_IN
+      mpn: MC 1,5/10-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: DI3_IN
+      mpn: MC 1,5/10-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: DI4_IN
+      mpn: MC 1,5/10-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: COMA
+      mpn: MC 1,5/10-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: DI5_IN
+      mpn: MC 1,5/10-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: DI6_IN
+      mpn: MC 1,5/10-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: DI7_IN
+      mpn: MC 1,5/10-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: DI8_IN
+      mpn: MC 1,5/10-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: COMB
+      mpn: MC 1,5/10-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+  J_RLY:
+    ref: J24
+    description: ''
+    mpn: MC 1,5/8-G-3,81
+    footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_8-G-3.81_1x08_P3.81mm_Horizontal
+    pins:
+    - pin: '1'
+      net: R1_NO
+      mpn: MC 1,5/8-G-3,81
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_8-G-3.81_1x08_P3.81mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: R1_COM
+      mpn: MC 1,5/8-G-3,81
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_8-G-3.81_1x08_P3.81mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: R2_NO
+      mpn: MC 1,5/8-G-3,81
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_8-G-3.81_1x08_P3.81mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: R2_COM
+      mpn: MC 1,5/8-G-3,81
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_8-G-3.81_1x08_P3.81mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: R3_NO
+      mpn: MC 1,5/8-G-3,81
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_8-G-3.81_1x08_P3.81mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: R3_COM
+      mpn: MC 1,5/8-G-3,81
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_8-G-3.81_1x08_P3.81mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: R4_NO
+      mpn: MC 1,5/8-G-3,81
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_8-G-3.81_1x08_P3.81mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: R4_COM
+      mpn: MC 1,5/8-G-3,81
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_8-G-3.81_1x08_P3.81mm_Horizontal
+      variant: ALL
+      dnp: false
+  J_ANA:
+    ref: J25
+    description: ''
+    mpn: MC 1,5/12-G-3,5
+    footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+    pins:
+    - pin: '1'
+      net: AI1
+      mpn: MC 1,5/12-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: AI2
+      mpn: MC 1,5/12-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: AGND
+      mpn: MC 1,5/12-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: AI3
+      mpn: MC 1,5/12-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: AI4
+      mpn: MC 1,5/12-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: AGND
+      mpn: MC 1,5/12-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: AO1_J
+      mpn: MC 1,5/12-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: AO2_J
+      mpn: MC 1,5/12-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: AGND
+      mpn: MC 1,5/12-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: OW_DQ
+      mpn: MC 1,5/12-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: OW_3V3
+      mpn: MC 1,5/12-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: OW_GND
+      mpn: MC 1,5/12-G-3,5
+      footprint: Connector_Phoenix_MC:PhoenixContact_MC_1,5_12-G-3.5_1x12_P3.50mm_Horizontal
+      variant: ALL
+      dnp: false
+  J_FAN:
+    ref: J27
+    description: ''
+    mpn: BM04B-SRSS-TB
+    footprint: Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: BM04B-SRSS-TB
+      footprint: Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: +5V_FAN
+      mpn: BM04B-SRSS-TB
+      footprint: Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: FAN_TACH_J
+      mpn: BM04B-SRSS-TB
+      footprint: Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: FAN_PWM_OD
+      mpn: BM04B-SRSS-TB
+      footprint: Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical
+      variant: ALL
+      dnp: false
+  J_CON:
+    ref: J16
+    description: ''
+    mpn: BM03B-SRSS-TB
+    footprint: Connector_JST:JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical
+    pins:
+    - pin: '1'
+      net: CM5_DBG_TX
+      mpn: BM03B-SRSS-TB
+      footprint: Connector_JST:JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: BM03B-SRSS-TB
+      footprint: Connector_JST:JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: CM5_DBG_RX
+      mpn: BM03B-SRSS-TB
+      footprint: Connector_JST:JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical
+      variant: ALL
+      dnp: false
+  J_SWD:
+    ref: J14
+    description: RP2040 SWD (ARM 10-pin)
+    mpn: TC2050-IDC-NL
+    footprint: Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical
+    pins:
+    - pin: '1'
+      net: +3V3_AON
+      mpn: TC2050-IDC-NL
+      footprint: Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: EC_SWDIO
+      mpn: TC2050-IDC-NL
+      footprint: Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: TC2050-IDC-NL
+      footprint: Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: EC_SWCLK
+      mpn: TC2050-IDC-NL
+      footprint: Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: TC2050-IDC-NL
+      footprint: Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND
+      mpn: TC2050-IDC-NL
+      footprint: Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: EC_RUN
+      mpn: TC2050-IDC-NL
+      footprint: Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical
+      variant: ALL
+      dnp: false
+  J_ZBSWD:
+    ref: J20
+    description: ''
+    mpn: TC2030-IDC-NL
+    footprint: Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical
+    pins:
+    - pin: '1'
+      net: +3V3_SYS
+      mpn: TC2030-IDC-NL
+      footprint: Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: ZB_SWDIO
+      mpn: TC2030-IDC-NL
+      footprint: Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ZB_RESET_N
+      mpn: TC2030-IDC-NL
+      footprint: Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ZB_SWCLK
+      mpn: TC2030-IDC-NL
+      footprint: Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: TC2030-IDC-NL
+      footprint: Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical
+      variant: ALL
+      dnp: false
+  J_QWIIC:
+    ref: J10
+    description: Qwiic / STEMMA QT
+    mpn: SM04B-SRSS-TB
+    footprint: Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: SM04B-SRSS-TB
+      footprint: Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: QWIIC_3V3
+      mpn: SM04B-SRSS-TB
+      footprint: Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: I2C1_SDA
+      mpn: SM04B-SRSS-TB
+      footprint: Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: I2C1_SCL
+      mpn: SM04B-SRSS-TB
+      footprint: Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+      variant: ALL
+      dnp: false
+  J_EXP:
+    ref: J11
+    description: Internal expansion 2x8
+    mpn: PinHeader_2x08
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+    pins:
+    - pin: '1'
+      net: EXP_3V3
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: EXP_5V
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: I2C1_SDA
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: I2C1_SCL
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: SPI0_SCLK
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: SPI0_CE1_EXP
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: SPI0_MOSI
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: SPI0_MISO
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GND
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: EXP_EC_SDA
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: EXP_EC_SCL
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: GND
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: PinHeader_2x08
+      footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+  J_SPK:
+    ref: J26
+    description: ''
+    mpn: S2B-PH-SM4-TB
+    footprint: Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal
+    pins:
+    - pin: '1'
+      net: SPK_P
+      mpn: S2B-PH-SM4-TB
+      footprint: Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: SPK_N
+      mpn: S2B-PH-SM4-TB
+      footprint: Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal
+      variant: FULL
+      dnp: false
+  J_DPWR:
+    ref: J28
+    description: ''
+    mpn: PinHeader_1x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    pins:
+    - pin: '1'
+      net: DPWR_5V
+      mpn: PinHeader_1x02
+      footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: PinHeader_1x02
+      footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+  J_XUSB:
+    ref: J17
+    description: ''
+    mpn: SM04B-GHS-TB
+    footprint: Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal
+    pins:
+    - pin: '1'
+      net: XUSB_VBUS
+      mpn: SM04B-GHS-TB
+      footprint: Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: HUB_DM4
+      mpn: SM04B-GHS-TB
+      footprint: Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: HUB_DP4
+      mpn: SM04B-GHS-TB
+      footprint: Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: SM04B-GHS-TB
+      footprint: Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal
+      variant: ALL
+      dnp: false
+  J_SIM:
+    ref: J19
+    description: ''
+    mpn: SIM8060-6-1-14-00-A
+    footprint: Connector_Card:nanoSIM_GCT_SIM8060-6-1-14-00
+    pins:
+    - pin: '1'
+      net: SIM_VCC
+      mpn: SIM8060-6-1-14-00-A
+      footprint: Connector_Card:nanoSIM_GCT_SIM8060-6-1-14-00
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SIM_RST
+      mpn: SIM8060-6-1-14-00-A
+      footprint: Connector_Card:nanoSIM_GCT_SIM8060-6-1-14-00
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SIM_CLK
+      mpn: SIM8060-6-1-14-00-A
+      footprint: Connector_Card:nanoSIM_GCT_SIM8060-6-1-14-00
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: SIM8060-6-1-14-00-A
+      footprint: Connector_Card:nanoSIM_GCT_SIM8060-6-1-14-00
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: SIM_DATA
+      mpn: SIM8060-6-1-14-00-A
+      footprint: Connector_Card:nanoSIM_GCT_SIM8060-6-1-14-00
+      variant: ALL
+      dnp: false
+    - pin: SH
+      net: GND
+      mpn: SIM8060-6-1-14-00-A
+      footprint: Connector_Card:nanoSIM_GCT_SIM8060-6-1-14-00
+      variant: ALL
+      dnp: false
+    - pin: SW
+      net: SIM_DET
+      mpn: SIM8060-6-1-14-00-A
+      footprint: Connector_Card:nanoSIM_GCT_SIM8060-6-1-14-00
+      variant: ALL
+      dnp: false
+  J_SVC:
+    ref: J15
+    description: USB-C service port
+    mpn: USB4105-GF-A
+    footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+    pins:
+    - pin: A1
+      net: GND
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: A12
+      net: GND
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: A4
+      net: SVC_VBUS
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: A5
+      net: SVC_CC1
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: A6
+      net: SVC_DP
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: A7
+      net: SVC_DM
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: A9
+      net: SVC_VBUS
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: B1
+      net: GND
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: B12
+      net: GND
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: B4
+      net: SVC_VBUS
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: B5
+      net: SVC_CC2
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: B6
+      net: SVC_DP
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: B7
+      net: SVC_DM
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: B9
+      net: SVC_VBUS
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: SH
+      net: GND
+      mpn: USB4105-GF-A
+      footprint: Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+      variant: ALL
+      dnp: false
+  J_ETH:
+    ref: J9
+    description: GbE PoE+ magjack
+    mpn: JK0-0177NL
+    footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+    pins:
+    - pin: '1'
+      net: ETH_PHY_CT
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: ETH_MDI2_N
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ETH_MDI2_P
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ETH_MDI1_P
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: ETH_MDI1_N
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: ETH_PHY_CT
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: ETH_PHY_CT
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: ETH_MDI3_P
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: ETH_MDI3_N
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: ETH_MDI0_N
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: ETH_MDI0_P
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: ETH_PHY_CT
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: ETH_LED_G_A
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: ETH_LED_ACT_N
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: ETH_LED_Y_A
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: ETH_LED_SPD_N
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: ETH_CT1
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: ETH_CT2
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: ETH_CT3
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: ETH_CT4
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: SH
+      net: GND
+      mpn: JK0-0177NL
+      footprint: Connector_RJ:RJ45_Pulse_JK00177NL_Horizontal
+      variant: ALL
+      dnp: false
+  J_USB3:
+    ref: J3
+    description: Stacked USB-A 3.0
+    mpn: 48406-0001
+    footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+    pins:
+    - pin: '1'
+      net: USB3_0_VBUS
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: USB3_0_D_N
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: USB3_0_D_P
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: USB3_0_RX_N
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: USB3_0_RX_P
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: USB3_0_TX_N
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: USB3_0_TX_P
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: USB3_1_VBUS
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: USB3_1_D_N
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: USB3_1_D_P
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: USB3_1_RX_N
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: USB3_1_RX_P
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: USB3_1_TX_N
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: USB3_1_TX_P
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+    - pin: SH
+      net: GND
+      mpn: 48406-0001
+      footprint: Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked
+      variant: ALL
+      dnp: false
+  J_HDMI0:
+    ref: J1
+    description: HDMI 2.0 type A
+    mpn: 10029449-001RLF
+    footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+    pins:
+    - pin: '1'
+      net: HDMI0_D2_P
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: HDMI0_D2_N
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: HDMI0_D1_P
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: HDMI0_D1_N
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: HDMI0_D0_P
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: HDMI0_D0_N
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: HDMI0_CLK_P
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: GND
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: HDMI0_CLK_N
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: HDMI0_CEC
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: HDMI0_SCL
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: HDMI0_SDA
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: HDMI0_5V
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: HDMI0_HPD
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: SH
+      net: GND
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+  J_HDMI1:
+    ref: J2
+    description: HDMI 2.0 type A
+    mpn: 10029449-001RLF
+    footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+    pins:
+    - pin: '1'
+      net: HDMI1_D2_P
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: HDMI1_D2_N
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: HDMI1_D1_P
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: HDMI1_D1_N
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: HDMI1_D0_P
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: HDMI1_D0_N
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: HDMI1_CLK_P
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: GND
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: HDMI1_CLK_N
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: HDMI1_CEC
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: HDMI1_SCL
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: HDMI1_SDA
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: HDMI1_5V
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: HDMI1_HPD
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: SH
+      net: GND
+      mpn: 10029449-001RLF
+      footprint: Connector_Video:HDMI_A_Amphenol_10029449-x01xLF_Horizontal
+      variant: ALL
+      dnp: false
+  J_CAM:
+    ref: J4
+    description: 22-pin MIPI FPC
+    mpn: FH12-22S-0.5SH
+    footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: MIPI1_D0_N
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: MIPI1_D0_P
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: MIPI1_D1_N
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: MIPI1_D1_P
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: MIPI1_CLK_N
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: MIPI1_CLK_P
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: MIPI1_D2_N
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: MIPI1_D2_P
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: MIPI1_D3_N
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: MIPI1_D3_P
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: CAM_GPIO
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: CAM_SCL
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: CAM_SDA
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: +3V3_CM5
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+  J_DSI:
+    ref: J5
+    description: 22-pin MIPI FPC
+    mpn: FH12-22S-0.5SH
+    footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: MIPI0_D0_N
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: MIPI0_D0_P
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: MIPI0_D1_N
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: MIPI0_D1_P
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: MIPI0_CLK_N
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: MIPI0_CLK_P
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: MIPI0_D2_N
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: MIPI0_D2_P
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: MIPI0_D3_N
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: MIPI0_D3_P
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: DSI_GPIO
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: CAM_SCL
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: CAM_SDA
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: +3V3_CM5
+      mpn: FH12-22S-0.5SH
+      footprint: Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal
+      variant: ALL
+      dnp: false
+  J_M2:
+    ref: J6
+    description: M.2 M-key socket
+    mpn: MTSSD03-67MSW337
+    footprint: Acadia:M2_M_Key_Socket
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: +3V3_M2
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: +3V3_M2
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: +3V3_M2
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: +3V3_M2
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: +3V3_M2
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: +3V3_M2
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '27'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '33'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '39'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '41'
+      net: PCIE_RX_N
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '43'
+      net: PCIE_RX_P
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '45'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '47'
+      net: PCIE_TX_N
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '49'
+      net: PCIE_TX_P
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '50'
+      net: PCIE_NRST
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '51'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '52'
+      net: PCIE_CLKREQ_N
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '53'
+      net: PCIE_REFCLK_N
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '54'
+      net: PCIE_WAKE_N
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '55'
+      net: PCIE_REFCLK_P
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '57'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '70'
+      net: +3V3_M2
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '71'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '72'
+      net: +3V3_M2
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '73'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '74'
+      net: +3V3_M2
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '75'
+      net: GND
+      mpn: MTSSD03-67MSW337
+      footprint: Acadia:M2_M_Key_Socket
+      variant: ALL
+      dnp: false
+  J_LTE:
+    ref: J18
+    description: M.2 B-key LTE socket
+    mpn: 2199230-4
+    footprint: Acadia:M2_B_Key_Socket
+    pins:
+    - pin: '2'
+      net: +3V3_SYS
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: +3V3_SYS
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: LTE_PWROFF_N
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: HUB_DP1
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: LTE_WDIS_N
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: HUB_DM1
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: LTE_LED_N
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: GND
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '27'
+      net: GND
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '30'
+      net: SIM_RST
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '32'
+      net: SIM_CLK
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '33'
+      net: GND
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '34'
+      net: SIM_DATA
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '36'
+      net: SIM_VCC
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '39'
+      net: GND
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '45'
+      net: GND
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '51'
+      net: GND
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '57'
+      net: GND
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '66'
+      net: SIM_DET
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '67'
+      net: LTE_RESET_N
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '70'
+      net: +3V3_SYS
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '71'
+      net: GND
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '72'
+      net: +3V3_SYS
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '73'
+      net: GND
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+    - pin: '74'
+      net: +3V3_SYS
+      mpn: 2199230-4
+      footprint: Acadia:M2_B_Key_Socket
+      variant: ALL
+      dnp: false
+  SW_CFG:
+    ref: SW1
+    description: Service / boot-EEPROM WP DIP
+    mpn: TDA02H0SB1
+    footprint: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W8.61mm_P2.54mm
+    pins:
+    - pin: '1'
+      net: nSVC_FORCE
+      mpn: TDA02H0SB1
+      footprint: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W8.61mm_P2.54mm
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: EEPROM_nWP
+      mpn: TDA02H0SB1
+      footprint: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W8.61mm_P2.54mm
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: TDA02H0SB1
+      footprint: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W8.61mm_P2.54mm
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: TDA02H0SB1
+      footprint: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W8.61mm_P2.54mm
+      variant: ALL
+      dnp: false
+  SW_TSER:
+    ref: SW5
+    description: ''
+    mpn: TDA02H0SK1
+    footprint: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W8.61mm_P2.54mm
+    pins:
+    - pin: '1'
+      net: SER_TERM
+      mpn: TDA02H0SK1
+      footprint: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W8.61mm_P2.54mm
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: +5V_ISO_SER
+      mpn: TDA02H0SK1
+      footprint: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W8.61mm_P2.54mm
+      variant: ALL
+      dnp: false
+  SW_TCAN:
+    ref: SW4
+    description: ''
+    mpn: TDA02H0SK1
+    footprint: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W8.61mm_P2.54mm
+    pins:
+    - pin: '1'
+      net: CAN_H
+      mpn: TDA02H0SK1
+      footprint: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W8.61mm_P2.54mm
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: CAN_TERM
+      mpn: TDA02H0SK1
+      footprint: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W8.61mm_P2.54mm
+      variant: ALL
+      dnp: false
+  J_WDDIS:
+    ref: J13
+    description: Watchdog-disable jumper
+    mpn: PinHeader_1x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    pins:
+    - pin: '1'
+      net: WDT_SET1
+      mpn: PinHeader_1x02
+      footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: PinHeader_1x02
+      footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+      variant: ALL
+      dnp: false
+  H1:
+    ref: H1
+    description: FE mounting hole H1
+    mpn: MountingHole_FE
+    footprint: Acadia:MountingHole_FE
+    pins:
+    - pin: '1'
+      net: FE
+      mpn: MountingHole_FE
+      footprint: Acadia:MountingHole_FE
+      variant: ALL
+      dnp: false
+  H2:
+    ref: H2
+    description: FE mounting hole H2
+    mpn: MountingHole_FE
+    footprint: Acadia:MountingHole_FE
+    pins:
+    - pin: '1'
+      net: FE
+      mpn: MountingHole_FE
+      footprint: Acadia:MountingHole_FE
+      variant: ALL
+      dnp: false
+  BT1:
+    ref: BT1
+    description: CR2032 RTC backup
+    mpn: Keystone 3034
+    footprint: Battery:BatteryHolder_Keystone_3034_1x20mm
+    pins:
+    - pin: '1'
+      net: VBAT_RTC
+      mpn: Keystone 3034
+      footprint: Battery:BatteryHolder_Keystone_3034_1x20mm
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: Keystone 3034
+      footprint: Battery:BatteryHolder_Keystone_3034_1x20mm
+      variant: ALL
+      dnp: false
+cm5:
+  GND:
+    logical_pin: '1'
+    connector: J1
+    pad: '1'
+  Ethernet_Pair3_P:
+    logical_pin: '3'
+    connector: J1
+    pad: '3'
+  Ethernet_Pair1_P:
+    logical_pin: '4'
+    connector: J1
+    pad: '4'
+  Ethernet_Pair3_N:
+    logical_pin: '5'
+    connector: J1
+    pad: '5'
+  Ethernet_Pair1_N:
+    logical_pin: '6'
+    connector: J1
+    pad: '6'
+  Ethernet_Pair2_N:
+    logical_pin: '9'
+    connector: J1
+    pad: '9'
+  Ethernet_Pair0_N:
+    logical_pin: '10'
+    connector: J1
+    pad: '10'
+  Ethernet_Pair2_P:
+    logical_pin: '11'
+    connector: J1
+    pad: '11'
+  Ethernet_Pair0_P:
+    logical_pin: '12'
+    connector: J1
+    pad: '12'
+  Ethernet_nLED3:
+    logical_pin: '15'
+    connector: J1
+    pad: '15'
+  Fan_Tacho:
+    logical_pin: '16'
+    connector: J1
+    pad: '16'
+  Ethernet_nLED2:
+    logical_pin: '17'
+    connector: J1
+    pad: '17'
+  Ethernet_SYNC_OUT:
+    logical_pin: '18'
+    connector: J1
+    pad: '18'
+  Fan_PWM:
+    logical_pin: '19'
+    connector: J1
+    pad: '19'
+  EEPROM_nWP:
+    logical_pin: '20'
+    connector: J1
+    pad: '20'
+  LED_nACT:
+    logical_pin: '21'
+    connector: J1
+    pad: '21'
+  GPIO26:
+    logical_pin: '24'
+    connector: J1
+    pad: '24'
+  GPIO21:
+    logical_pin: '25'
+    connector: J1
+    pad: '25'
+  GPIO19:
+    logical_pin: '26'
+    connector: J1
+    pad: '26'
+  GPIO20:
+    logical_pin: '27'
+    connector: J1
+    pad: '27'
+  GPIO13:
+    logical_pin: '28'
+    connector: J1
+    pad: '28'
+  GPIO16:
+    logical_pin: '29'
+    connector: J1
+    pad: '29'
+  GPIO6:
+    logical_pin: '30'
+    connector: J1
+    pad: '30'
+  GPIO12:
+    logical_pin: '31'
+    connector: J1
+    pad: '31'
+  GPIO5:
+    logical_pin: '34'
+    connector: J1
+    pad: '34'
+  GPIO1:
+    logical_pin: '35'
+    connector: J1
+    pad: '35'
+  GPIO0:
+    logical_pin: '36'
+    connector: J1
+    pad: '36'
+  GPIO7:
+    logical_pin: '37'
+    connector: J1
+    pad: '37'
+  GPIO11:
+    logical_pin: '38'
+    connector: J1
+    pad: '38'
+  GPIO8:
+    logical_pin: '39'
+    connector: J1
+    pad: '39'
+  GPIO9:
+    logical_pin: '40'
+    connector: J1
+    pad: '40'
+  GPIO25:
+    logical_pin: '41'
+    connector: J1
+    pad: '41'
+  GPIO10:
+    logical_pin: '44'
+    connector: J1
+    pad: '44'
+  GPIO24:
+    logical_pin: '45'
+    connector: J1
+    pad: '45'
+  GPIO22:
+    logical_pin: '46'
+    connector: J1
+    pad: '46'
+  GPIO23:
+    logical_pin: '47'
+    connector: J1
+    pad: '47'
+  GPIO27:
+    logical_pin: '48'
+    connector: J1
+    pad: '48'
+  GPIO18:
+    logical_pin: '49'
+    connector: J1
+    pad: '49'
+  GPIO17:
+    logical_pin: '50'
+    connector: J1
+    pad: '50'
+  GPIO15:
+    logical_pin: '51'
+    connector: J1
+    pad: '51'
+  GPIO4:
+    logical_pin: '54'
+    connector: J1
+    pad: '54'
+  GPIO14:
+    logical_pin: '55'
+    connector: J1
+    pad: '55'
+  GPIO3:
+    logical_pin: '56'
+    connector: J1
+    pad: '56'
+  SD_CLK:
+    logical_pin: '57'
+    connector: J1
+    pad: '57'
+  GPIO2:
+    logical_pin: '58'
+    connector: J1
+    pad: '58'
+  SD_DAT3:
+    logical_pin: '61'
+    connector: J1
+    pad: '61'
+  SD_CMD:
+    logical_pin: '62'
+    connector: J1
+    pad: '62'
+  SD_DAT0:
+    logical_pin: '63'
+    connector: J1
+    pad: '63'
+  SD_DAT5:
+    logical_pin: '64'
+    connector: J1
+    pad: '64'
+  SD_DAT1:
+    logical_pin: '67'
+    connector: J1
+    pad: '67'
+  SD_DAT4:
+    logical_pin: '68'
+    connector: J1
+    pad: '68'
+  SD_DAT2:
+    logical_pin: '69'
+    connector: J1
+    pad: '69'
+  SD_DAT7:
+    logical_pin: '70'
+    connector: J1
+    pad: '70'
+  SD_DAT6:
+    logical_pin: '72'
+    connector: J1
+    pad: '72'
+  SD_VDD_OVERRIDE:
+    logical_pin: '73'
+    connector: J1
+    pad: '73'
+  SD_PWR_ON:
+    logical_pin: '75'
+    connector: J1
+    pad: '75'
+  VBAT:
+    logical_pin: '76'
+    connector: J1
+    pad: '76'
+  5V:
+    logical_pin: '77'
+    connector: J1
+    pad: '77'
+  GPIO_VREF:
+    logical_pin: '78'
+    connector: J1
+    pad: '78'
+  SCL0:
+    logical_pin: '80'
+    connector: J1
+    pad: '80'
+  SDA0:
+    logical_pin: '82'
+    connector: J1
+    pad: '82'
+  CM5_3.3V:
+    logical_pin: '84'
+    connector: J1
+    pad: '84'
+  CM5_1.8V:
+    logical_pin: '88'
+    connector: J1
+    pad: '88'
+  WL_nDisable:
+    logical_pin: '89'
+    connector: J1
+    pad: '89'
+  BT_nDisable:
+    logical_pin: '91'
+    connector: J1
+    pad: '91'
+  PWR_Button:
+    logical_pin: '92'
+    connector: J1
+    pad: '92'
+  nRPIBOOT:
+    logical_pin: '93'
+    connector: J1
+    pad: '93'
+  CC1:
+    logical_pin: '94'
+    connector: J1
+    pad: '94'
+  LED_nPWR:
+    logical_pin: '95'
+    connector: J1
+    pad: '95'
+  CC2:
+    logical_pin: '96'
+    connector: J1
+    pad: '96'
+  CAM_GPIO0:
+    logical_pin: '97'
+    connector: J1
+    pad: '97'
+  PMIC_Enable:
+    logical_pin: '99'
+    connector: J1
+    pad: '99'
+  CAM_GPIO1:
+    logical_pin: '100'
+    connector: J1
+    pad: '100'
+  USB_OTG_ID:
+    logical_pin: '101'
+    connector: J2
+    pad: '1'
+  PCIe_CLK_nREQ:
+    logical_pin: '102'
+    connector: J2
+    pad: '2'
+  USB_N:
+    logical_pin: '103'
+    connector: J2
+    pad: '3'
+  PCIE_nWAKE:
+    logical_pin: '104'
+    connector: J2
+    pad: '4'
+  USB_P:
+    logical_pin: '105'
+    connector: J2
+    pad: '5'
+  PCIE_PWR_EN:
+    logical_pin: '106'
+    connector: J2
+    pad: '6'
+  PCIe_nRST:
+    logical_pin: '109'
+    connector: J2
+    pad: '9'
+  PCIe_CLK_P:
+    logical_pin: '110'
+    connector: J2
+    pad: '10'
+  VBUS_EN:
+    logical_pin: '111'
+    connector: J2
+    pad: '11'
+  PCIe_CLK_N:
+    logical_pin: '112'
+    connector: J2
+    pad: '12'
+  MIPI0_D0_N:
+    logical_pin: '115'
+    connector: J2
+    pad: '15'
+  PCIe_RX_P:
+    logical_pin: '116'
+    connector: J2
+    pad: '16'
+  MIPI0_D0_P:
+    logical_pin: '117'
+    connector: J2
+    pad: '17'
+  PCIe_RX_N:
+    logical_pin: '118'
+    connector: J2
+    pad: '18'
+  MIPI0_D1_N:
+    logical_pin: '121'
+    connector: J2
+    pad: '21'
+  PCIe_TX_P:
+    logical_pin: '122'
+    connector: J2
+    pad: '22'
+  MIPI0_D1_P:
+    logical_pin: '123'
+    connector: J2
+    pad: '23'
+  PCIe_TX_N:
+    logical_pin: '124'
+    connector: J2
+    pad: '24'
+  MIPI0_C_N:
+    logical_pin: '127'
+    connector: J2
+    pad: '27'
+  USB3-0-RX_N:
+    logical_pin: '128'
+    connector: J2
+    pad: '28'
+  MIPI0_C_P:
+    logical_pin: '129'
+    connector: J2
+    pad: '29'
+  USB3-0-RX_P:
+    logical_pin: '130'
+    connector: J2
+    pad: '30'
+  MIPI0_D2_N:
+    logical_pin: '133'
+    connector: J2
+    pad: '33'
+  USB3-0-DP:
+    logical_pin: '134'
+    connector: J2
+    pad: '34'
+  MIPI0_D2_P:
+    logical_pin: '135'
+    connector: J2
+    pad: '35'
+  USB3-0-DM:
+    logical_pin: '136'
+    connector: J2
+    pad: '36'
+  MIPI0_D3_N:
+    logical_pin: '139'
+    connector: J2
+    pad: '39'
+  USB3-0-TX_N:
+    logical_pin: '140'
+    connector: J2
+    pad: '40'
+  MIPI0_D3_P:
+    logical_pin: '141'
+    connector: J2
+    pad: '41'
+  USB3-0-TX_P:
+    logical_pin: '142'
+    connector: J2
+    pad: '42'
+  HDMI1_HOTPLUG:
+    logical_pin: '143'
+    connector: J2
+    pad: '43'
+  HDMI1_SDA:
+    logical_pin: '145'
+    connector: J2
+    pad: '45'
+  HDMI1_TX2_P:
+    logical_pin: '146'
+    connector: J2
+    pad: '46'
+  HDMI1_SCL:
+    logical_pin: '147'
+    connector: J2
+    pad: '47'
+  HDMI1_TX2_N:
+    logical_pin: '148'
+    connector: J2
+    pad: '48'
+  HDMI1_CEC:
+    logical_pin: '149'
+    connector: J2
+    pad: '49'
+  HDMI0_CEC:
+    logical_pin: '151'
+    connector: J2
+    pad: '51'
+  HDMI1_TX1_P:
+    logical_pin: '152'
+    connector: J2
+    pad: '52'
+  HDMI0_HOTPLUG:
+    logical_pin: '153'
+    connector: J2
+    pad: '53'
+  HDMI1_TX1_N:
+    logical_pin: '154'
+    connector: J2
+    pad: '54'
+  USB3-1-RX_N:
+    logical_pin: '157'
+    connector: J2
+    pad: '57'
+  HDMI1_TX0_P:
+    logical_pin: '158'
+    connector: J2
+    pad: '58'
+  USB3-1-RX_P:
+    logical_pin: '159'
+    connector: J2
+    pad: '59'
+  HDMI1_TX0_N:
+    logical_pin: '160'
+    connector: J2
+    pad: '60'
+  USB3-1-DP:
+    logical_pin: '163'
+    connector: J2
+    pad: '63'
+  HDMI1_CLK_P:
+    logical_pin: '164'
+    connector: J2
+    pad: '64'
+  USB3-1-DM:
+    logical_pin: '165'
+    connector: J2
+    pad: '65'
+  HDMI1_CLK_N:
+    logical_pin: '166'
+    connector: J2
+    pad: '66'
+  USB3-1-TX_N:
+    logical_pin: '169'
+    connector: J2
+    pad: '69'
+  HDMI0_TX2_P:
+    logical_pin: '170'
+    connector: J2
+    pad: '70'
+  USB3-1-TX_P:
+    logical_pin: '171'
+    connector: J2
+    pad: '71'
+  HDMI0_TX2_N:
+    logical_pin: '172'
+    connector: J2
+    pad: '72'
+  MIPI1_D0_N:
+    logical_pin: '175'
+    connector: J2
+    pad: '75'
+  HDMI0_TX1_P:
+    logical_pin: '176'
+    connector: J2
+    pad: '76'
+  MIPI1_D0_P:
+    logical_pin: '177'
+    connector: J2
+    pad: '77'
+  HDMI0_TX1_N:
+    logical_pin: '178'
+    connector: J2
+    pad: '78'
+  MIPI1_D1_N:
+    logical_pin: '181'
+    connector: J2
+    pad: '81'
+  HDMI0_TX0_P:
+    logical_pin: '182'
+    connector: J2
+    pad: '82'
+  MIPI1_D1_P:
+    logical_pin: '183'
+    connector: J2
+    pad: '83'
+  HDMI0_TX0_N:
+    logical_pin: '184'
+    connector: J2
+    pad: '84'
+  MIPI1_C_N:
+    logical_pin: '187'
+    connector: J2
+    pad: '87'
+  HDMI0_CLK_P:
+    logical_pin: '188'
+    connector: J2
+    pad: '88'
+  MIPI1_C_P:
+    logical_pin: '189'
+    connector: J2
+    pad: '89'
+  HDMI0_CLK_N:
+    logical_pin: '190'
+    connector: J2
+    pad: '90'
+  MIPI1_D2_N:
+    logical_pin: '193'
+    connector: J2
+    pad: '93'
+  MIPI1_D3_N:
+    logical_pin: '194'
+    connector: J2
+    pad: '94'
+  MIPI1_D2_P:
+    logical_pin: '195'
+    connector: J2
+    pad: '95'
+  MIPI1_D3_P:
+    logical_pin: '196'
+    connector: J2
+    pad: '96'
+  HDMI0_SDA:
+    logical_pin: '199'
+    connector: J2
+    pad: '99'
+  HDMI0_SCL:
+    logical_pin: '200'
+    connector: J2
+    pad: '100'

@@ -1,0 +1,46 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 538.5827 123.5906] /Resources << /Font << /F1 3 0 R >> /ProcSet [/PDF] >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 657 >>
+stream
+q 2.8346457 0 0 2.8346457 0 0 cm
+BT /F1 1.700 Tf -1.452 32.700 Td (RS485/232 A/TX B/RX SH ?iso) Tj ET
+BT /F1 1.700 Tf 20.716 32.200 Td (TERM SLOW) Tj ET
+BT /F1 1.700 Tf 32.460 32.700 Td (CAN H L SH ?iso) Tj ET
+BT /F1 1.700 Tf 49.392 32.200 Td (CAN TERM) Tj ET
+BT /F1 1.700 Tf 58.784 32.700 Td (DI1 DI2 DI3 DI4 COMA DI5 DI6 DI7 DI8 COMB) Tj ET
+BT /F1 1.700 Tf 98.466 32.700 Td (R1 NO C  R2 NO C  R3 NO C  R4 NO C) Tj ET
+BT /F1 1.900 Tf 152.872 15.500 Td (WiFi) Tj ET
+BT /F1 1.900 Tf 160.404 3.000 Td (LTE) Tj ET
+BT /F1 1.900 Tf 165.276 15.500 Td (LTE DIV) Tj ET
+BT /F1 1.900 Tf 172.808 3.000 Td (ZB/THR) Tj ET
+BT /F1 2.200 Tf 138.152 34.000 Td (SIM) Tj ET
+Q
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000370 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1078
+%%EOF

@@ -1,36 +1,6 @@
-# Build outputs (make build)
-output/
-
-# KiCad backups, locks and caches
-*-backups/
-*.kicad_prl
-*.lck
-\#auto_saved_files#
-_autosave-*
-fp-info-cache
-*.bak
-
-# FreeCAD backups
 *.FCBak
-*.FCStd1
-
-# Python
+*.lck
+*-backups/
+fp-info-cache
+~*
 __pycache__/
-*.pyc
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Temporary files
-*.tmp
-*.log
-
-# Vendor 3D models fetched by make fetch-models
-lib/vendor-3d/

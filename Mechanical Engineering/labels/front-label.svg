@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="120.68mm" height="68mm" viewBox="0 0 120.68 68">
+<g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="black" font-family="Helvetica, Arial, sans-serif">
+<polygon points="0.500,67.500 120.180,67.500 120.180,0.500 0.500,0.500" stroke-width="0.2" fill="none" stroke="black"/>
+<text x="60.340" y="10.000" font-size="8" text-anchor="middle" font-weight="bold" fill="black" stroke="none">Acadia</text>
+<text x="60.340" y="16.000" font-size="2.6" text-anchor="middle" fill="black" stroke="none">building automation gateway</text>
+<circle cx="91.600" cy="65.000" r="2.150" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="91.600" y="68.400" font-size="2.2" text-anchor="middle" fill="black" stroke="none">PWR</text>
+<circle cx="95.600" cy="65.000" r="2.150" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="95.600" y="68.400" font-size="2.2" text-anchor="middle" fill="black" stroke="none">ACT</text>
+<circle cx="99.600" cy="65.000" r="2.150" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="99.600" y="68.400" font-size="2.2" text-anchor="middle" fill="black" stroke="none">STAT</text>
+<circle cx="103.600" cy="65.000" r="2.150" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="103.600" y="68.400" font-size="2.2" text-anchor="middle" fill="black" stroke="none">SYS</text>
+<circle cx="107.600" cy="65.000" r="2.150" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="107.600" y="68.400" font-size="2.2" text-anchor="middle" fill="black" stroke="none">LTE</text>
+<circle cx="54.150" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="54.150" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">DI1</text>
+<circle cx="57.650" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="57.650" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">DI2</text>
+<circle cx="61.150" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="61.150" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">DI3</text>
+<circle cx="64.650" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="64.650" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">DI4</text>
+<circle cx="71.650" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="71.650" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">DI5</text>
+<circle cx="75.150" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="75.150" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">DI6</text>
+<circle cx="78.650" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="78.650" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">DI7</text>
+<circle cx="82.150" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="82.150" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">DI8</text>
+<circle cx="94.820" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="94.820" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">R1</text>
+<circle cx="102.440" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="102.440" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">R2</text>
+<circle cx="110.060" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="110.060" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">R3</text>
+<circle cx="117.680" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="117.680" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">R4</text>
+<circle cx="3.000" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="3.000" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">SER</text>
+<circle cx="31.200" cy="3.000" r="1.650" stroke-width="0.15" fill="none" stroke="black"/>
+<text x="31.200" y="6.000" font-size="1.9" text-anchor="middle" fill="black" stroke="none">CAN</text>
+</g></svg>

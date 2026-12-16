@@ -1,0 +1,155 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-16T21:27:20",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001",
+            "violations": []
+        },
+        {
+            "path": "/8.1a  CM5_HDMI/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/2da56071-95a9-5514-81b1-dc677fed1402",
+            "violations": []
+        },
+        {
+            "path": "/8.1b  CM5_USB3_MIPI/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/4589465e-1b98-51fd-8fe4-8538dafe68a2",
+            "violations": []
+        },
+        {
+            "path": "/8.2  PCIe_NVMe_M2/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/db50b94f-c661-59e5-b96d-12d1dd6d9f54",
+            "violations": []
+        },
+        {
+            "path": "/8.3a  CM5_Connectors_Core/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/edf6d642-8ecb-514d-85b3-c6caec7a7f7f",
+            "violations": []
+        },
+        {
+            "path": "/8.3b  CM5_Ethernet_GPIO/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/32fba6c9-4d42-517e-8dec-2e880459c0ce",
+            "violations": []
+        },
+        {
+            "path": "/8.4a  Power_DC_Input_eFuse/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/284fdca6-a898-5997-bda7-7b3fbeea5cd6",
+            "violations": []
+        },
+        {
+            "path": "/8.4b  Power_PoE_PD/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/21f3016c-76c7-5e3f-86e1-b7fe76cf6776",
+            "violations": []
+        },
+        {
+            "path": "/8.5a  Power_5V_Bucks/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/b3fc652b-3da3-52cb-afdc-0f648bb66e53",
+            "violations": []
+        },
+        {
+            "path": "/8.5b  Power_3V3_15V_Rails/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/dcc782c2-0778-5fb8-ae0e-cbf64dbe6ce0",
+            "violations": []
+        },
+        {
+            "path": "/8.6a  EC_RP2040_Core/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/b6b7c67c-7d34-5349-8091-30566f9aafa5",
+            "violations": []
+        },
+        {
+            "path": "/8.6b  EC_Watchdog_IO/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/2df3b118-d141-571b-9574-7575421b85a3",
+            "violations": []
+        },
+        {
+            "path": "/8.7  USB_Service_Console/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/d0aa1017-c3a6-5cc9-a3b8-f43436c213c3",
+            "violations": []
+        },
+        {
+            "path": "/8.8  USB_Internal_Hub/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/7a686997-2013-5bbc-a275-6359a8838e6a",
+            "violations": []
+        },
+        {
+            "path": "/8.9a  Wireless_LTE_SIM/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/1c640940-06e1-5929-8e56-63f5c5284eef",
+            "violations": []
+        },
+        {
+            "path": "/8.9b  Wireless_Zigbee_Thread/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/6de5185c-cd7a-5f6b-a0e3-d4a476304b9b",
+            "violations": []
+        },
+        {
+            "path": "/8.10a  Fieldbus_RS485_RS232/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/7be38893-5b7c-5672-b6c6-9e59881253b5",
+            "violations": []
+        },
+        {
+            "path": "/8.10b  Fieldbus_CAN/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/f821fb55-784f-542b-8a4b-bb1bdab22dfe",
+            "violations": []
+        },
+        {
+            "path": "/8.11a  Field_Digital_Inputs/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/9dcac2dd-f612-59bd-b075-a583ece0e3ab",
+            "violations": []
+        },
+        {
+            "path": "/8.11b  Field_Relay_Outputs/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/51ce550a-d5ba-5cc6-bab2-14340f174d20",
+            "violations": []
+        },
+        {
+            "path": "/8.12a  Analog_Inputs_ADC/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/34b3c066-1058-5501-b5aa-788d9d9dd328",
+            "violations": []
+        },
+        {
+            "path": "/8.12b  Analog_Outputs_1Wire/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/ca7e9047-0560-5d1e-af60-3ed3a8842978",
+            "violations": []
+        },
+        {
+            "path": "/8.13a  System_TPM_Audio_Fan/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/fbc9b356-5caa-5fef-ac5e-4dc064af6907",
+            "violations": []
+        },
+        {
+            "path": "/8.13b  System_Status_LEDs/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/e97e469c-195d-5c8e-b298-592d1b868fc8",
+            "violations": []
+        },
+        {
+            "path": "/8.13c  System_RTC_Mech_TP/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/144861c2-5f72-5a52-9dd1-b8fec7699b6a",
+            "violations": []
+        }
+    ],
+    "source": "Acadia.kicad_sch"
+}

@@ -1,0 +1,19 @@
+(version 1)
+# Acadia rev-A custom design rules (EE §10/§11.3)
+# The side-rail copper limit (EE §10/§11.3: 1.7 mm outer, 2.0 mm inner, from the
+# two X edges only) is checked by hardware/check/check_placement.py: an
+# edge_clearance rule cannot single out edges and would apply to all four.
+# Isolation barriers (YAML keep-outs): a domain keeps 2.0 mm clearance on every
+# layer to everything outside it.  FE (shield RC) and unused pins are excluded.
+(rule "barrier_iso_ser"
+  (constraint clearance (min 2.0mm))
+  (condition "A.NetClass == 'ISO_SER' && B.NetClass != 'ISO_SER' && B.NetName != 'FE' && B.NetName != 'unconnected-*'"))
+(rule "barrier_iso_can"
+  (constraint clearance (min 2.0mm))
+  (condition "A.NetClass == 'ISO_CAN' && B.NetClass != 'ISO_CAN' && B.NetName != 'FE' && B.NetName != 'unconnected-*'"))
+(rule "barrier_iso_di"
+  (constraint clearance (min 2.0mm))
+  (condition "A.NetClass == 'ISO_DI' && B.NetClass != 'ISO_DI' && B.NetName != 'FE' && B.NetName != 'unconnected-*'"))
+(rule "barrier_rly_3a"
+  (constraint clearance (min 2.0mm))
+  (condition "A.NetClass == 'RLY_3A' && B.NetClass != 'RLY_3A' && B.NetName != 'FE' && B.NetName != 'unconnected-*'"))

@@ -1,0 +1,51 @@
+Acadia rev-A enclosure - fit check
+model      : /repo/platforms/acadia/build/.work/enclosure/Acadia-Enclosure.FCStd
+params     : /repo/platforms/acadia/enclosure/params.csv
+interface  : spec/interface.yaml (schema 2, rev-A)
+PCB STEP   : /repo/platforms/acadia/build/.work/3d/Acadia.step
+PCB SHA256 : 8b5d49404e6ffe536f874004cc4b34656afa1cae8174143f8344606c219d5466
+ext_len 113.600 mm  envelope 190.00 x 117.60 x 43.60 mm (49.60 mm to fin tips)
+thermal    : FrontCover 713.4 cm2 (+245.2 cm2 / +52.4% vs flat), Extrusion 759.2 cm2, Al mass 684 g
+
+[PASS] 1   PCB and parts interference
+        PCB: PCB STEP /repo/platforms/acadia/build/.work/3d/Acadia.step (661 solids); clean
+[PASS] 2   PCB sits in the slots with section-6 clearances
+        slot 2.050 mm (0.175 per side at max board), centre 11.800 (target 11.800), slot floor 1.00 mm from the board edge, PCB strip void=True
+[PASS] 3   every YAML connector has its end-plate opening
+        15 openings, void and sized cut-out+0.6 (max error 0.02 mm): ok
+[PASS] 4   light-pipe hole at every YAML LED (position + diameter)
+        19 LEDs, max radial error 0.01 mm; ok
+[PASS] 5   thermal pad compression between 20 % and 40 %
+        pedestal bottom measured Z 19.80, SoC top 19.10, pad gap 0.70 mm -> 30 % compression
+[PASS] 6   mating plugs clear the plates and each other
+        12 plugs, min plug-to-plug gap 2.60 mm (>= 1.0 required): ok
+[PASS] 7   assembly order feasible (slide-in, drivers reachable)
+        PCB slide corridor, 2 rib screws, 8 cover screws, 8 end-plate screws: ok
+[PASS] 8   PCB connectors sit behind their openings
+        15 connectors; ok
+[PASS] 9   IP20: 12.5 mm sphere blocked at every opening
+        15 openings; deepest sphere centre 6.0 mm outside the plate inner face (min margin 6.0 mm), max sphere travel 2.2 mm; blockers are the plate or the receptacle bodies 2.3 mm behind the outer face
+[PASS] 10  webs >= 1.5 mm, tool envelopes, SIM card travel
+        all webs, 4 x D13 nut-driver envelopes and both SIM positions clear
+[PASS] 11  screw thread engagement >= 1.5 x D
+        22 screws; ok
+
+result: PASS (11 checks, 0 failed)
+
+note: check 8 is this report (ME section 9.8).
+
+exported files:
+  extrusion.step                                                 191871 bytes
+  extrusion.stl                                                  155884 bytes
+  front-cover.step                                               578260 bytes
+  front-cover.stl                                                377684 bytes
+  end-plate-top.step                                             176311 bytes
+  end-plate-top.stl                                              136684 bytes
+  end-plate-bottom.step                                          152839 bytes
+  end-plate-bottom.stl                                           130984 bytes
+  sim-cover.step                                                  29083 bytes
+  sim-cover.stl                                                   20484 bytes
+  pwr-plunger.step                                                 9562 bytes
+  pwr-plunger.stl                                                 37684 bytes
+  Acadia-assembly.step                                          1296034 bytes
+  Acadia-mech-bom.csv                                              3942 bytes

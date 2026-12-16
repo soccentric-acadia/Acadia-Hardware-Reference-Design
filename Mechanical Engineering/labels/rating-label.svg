@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="70mm" height="32mm" viewBox="0 0 70 32">
+<g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="black" font-family="Helvetica, Arial, sans-serif">
+<polygon points="0.300,31.700 69.700,31.700 69.700,0.300 0.300,0.300" stroke-width="0.2" fill="none" stroke="black"/>
+<text x="2.000" y="4.000" font-size="3" text-anchor="start" font-weight="bold" fill="black" stroke="none">Acadia  building automation gateway</text>
+<text x="2.000" y="7.300" font-size="2.4" text-anchor="start" fill="black" stroke="none">12-30 V DC, 60 W   (24 V AC NOT supported)</text>
+<text x="2.000" y="10.600" font-size="2.4" text-anchor="start" fill="black" stroke="none">IP20  |  0-50 degC ambient</text>
+<text x="2.000" y="13.900" font-size="2.2" text-anchor="start" fill="black" stroke="none">Full load derates above 25 degC</text>
+<text x="2.000" y="17.200" font-size="2.2" text-anchor="start" fill="black" stroke="none">CE  UKCA  FCC  WEEE   [RoHS]</text>
+<text x="2.000" y="20.500" font-size="2" text-anchor="start" fill="black" stroke="none">Contains FCC ID: ____________</text>
+<text x="2.000" y="23.800" font-size="2" text-anchor="start" fill="black" stroke="none">Soccentric  |  www.example.com/support</text>
+<text x="2.000" y="27.100" font-size="2" text-anchor="start" fill="black" stroke="none">SN: ______________  rev A</text>
+</g></svg>
