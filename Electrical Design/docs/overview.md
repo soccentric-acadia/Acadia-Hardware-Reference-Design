@@ -5,9 +5,8 @@ Revision: rev-A
 
 ## Board
 
-- Size: ? x ? mm, 6 layers, 1.6 mm
+- Size: 180.0 x 110.0 mm, 6 layers, 1.6 mm
 - Corner radius: 1.0 mm
-- Max component height: n/a mm top, n/a mm bottom
 - Mounting holes: 2
 - Edge connectors: 15
 - LEDs: 19
@@ -43,5 +42,5 @@ Revision: rev-A
 | 8.12a | Analog_Inputs_ADC | 4x analog inputs (0-10 V / 4-20 mA, ADS8688) (37 parts) |
 | 8.12b | Analog_Outputs_1Wire | 2x analog outputs (0-10 V, MCP4728 + OPA2192) and 1-Wire (25 parts) |
 | 8.13a | System_TPM_Audio_Fan | SLB9672 TPM 2.0, I2S audio amp/mic and PWM fan (20 parts) |
-| 8.13b | System_Status_LEDs | Front-panel status and channel LEDs (1 parts) |
+| 8.13b | System_Status_LEDs | Front-panel status and channel LEDs (1 part) |
 | 8.13c | System_RTC_Mech_TP | CR2032 RTC battery, FE bonding, mounting holes and test points (61 parts) |
